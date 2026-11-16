@@ -1,0 +1,2045 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-16",
+  "sourceNote": "依据 docs/action_library.md §3（37 个训练动作）与 §7.1 字段约定；技术要领取自 NSCA-CSCS 4th 与 ACE 私教手册 5th 动作技术章节。injuryFlags 与 docs/03_api.md §6.1 伤病映射表保持一致。",
+  "actions": [
+    {
+      "id": "bw-push-up",
+      "nameCn": "俯卧撑",
+      "nameEn": "Push-up",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "triceps-brachii",
+        "deltoid",
+        "rectus-abdominis"
+      ],
+      "cues": [
+        "双手略宽于肩，头、躯干、骨盆、脚跟呈一条直线",
+        "肘部与躯干约 45°夹角，胸部下沉至接近地面",
+        "推起全程肩胛骨稳定，不耸肩前顶"
+      ],
+      "drivePoints": [
+        "想象用手把地面推远，同时收紧臀部与核心"
+      ],
+      "mistakes": [
+        "塌腰或翘臀",
+        "肘部外展成 90°",
+        "头部前伸代替胸部下放"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-15",
+      "restSec": 60,
+      "contraindications": [
+        "腕关节疼痛者可用俯卧撑架减小腕背屈",
+        "肩前侧疼痛者慎做"
+      ],
+      "injuryFlags": [
+        "wrist"
+      ],
+      "stretchIds": [
+        "st-doorway-chest"
+      ],
+      "thumbnail": "/static/actions/bw-push-up.svg"
+    },
+    {
+      "id": "db-bench-press",
+      "nameCn": "哑铃卧推",
+      "nameEn": "Dumbbell bench press",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "deltoid",
+        "triceps-brachii"
+      ],
+      "cues": [
+        "仰卧，肩胛骨后缩下沉贴凳，双脚踩实地面",
+        "哑铃位于乳线两侧，肘部约 45° 打开",
+        "下放至大臂略低于躯干，再向中间推起"
+      ],
+      "drivePoints": [
+        "推起时想象把两只哑铃向中间夹，而非单纯向上举"
+      ],
+      "mistakes": [
+        "耸肩前顶肩",
+        "肘部外展 90°",
+        "下放过深导致肩关节前侧压力过大"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "8-12",
+      "restSec": 90,
+      "contraindications": [
+        "肩袖损伤者慎做",
+        "肩关节活动度不足时先降低幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-doorway-chest"
+      ],
+      "thumbnail": "/static/actions/db-bench-press.svg"
+    },
+    {
+      "id": "bb-bench-press",
+      "nameCn": "杠铃卧推",
+      "nameEn": "Barbell bench press",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "deltoid",
+        "triceps-brachii"
+      ],
+      "cues": [
+        "肩胛骨后缩下沉，胸部略微挺起，臀部不离凳",
+        "握距略宽于肩，杠铃下放至乳线附近",
+        "前臂基本垂直地面，推起时肘窝朝前"
+      ],
+      "drivePoints": [
+        "用双腿踩实地面形成下肢蹬地传导，杠铃沿斜向轨迹推起"
+      ],
+      "mistakes": [
+        "臀部离凳形成过度反弓",
+        "杠铃砸胸弹起",
+        "手腕过度后展"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "6-10",
+      "restSec": 120,
+      "contraindications": [
+        "肩袖损伤或肩峰撞击者慎做",
+        "无保护者时不宜单独挑战极限重量"
+      ],
+      "injuryFlags": [
+        "shoulder"
+      ],
+      "stretchIds": [
+        "st-doorway-chest"
+      ],
+      "thumbnail": "/static/actions/bb-bench-press.svg"
+    },
+    {
+      "id": "cable-fly",
+      "nameCn": "绳索夹胸",
+      "nameEn": "Cable chest fly",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "deltoid"
+      ],
+      "cues": [
+        "身体略前倾，一脚在前保持稳定",
+        "肘部保持微屈固定角度，双手沿弧线向中间合拢",
+        "合拢时胸部主动收缩，停顿 1 秒"
+      ],
+      "drivePoints": [
+        "全程保持肘角不变，用大臂画弧而不是屈伸肘"
+      ],
+      "mistakes": [
+        "变成推举动作",
+        "借助躯干前后晃动",
+        "合拢后继续用力挤压肩关节"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "肩前侧疼痛者减小合拢幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-doorway-chest"
+      ],
+      "thumbnail": "/static/actions/cable-fly.svg"
+    },
+    {
+      "id": "bw-pull-up",
+      "nameCn": "引体向上",
+      "nameEn": "Pull-up",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 3,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "biceps-brachii",
+        "rhomboids",
+        "trapezius"
+      ],
+      "cues": [
+        "正握略宽于肩，起始时肩胛骨先下沉后收",
+        "拉至下巴过杠，胸口贴近横杠",
+        "下放至手臂接近伸直，保持控制不甩落"
+      ],
+      "drivePoints": [
+        "想象用肘部向腰部方向拉，而不是用手臂拽杠"
+      ],
+      "mistakes": [
+        "耸肩借力",
+        "身体前后摆荡",
+        "半程幅度就返回"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "6-10",
+      "restSec": 120,
+      "contraindications": [
+        "肩关节不稳或肩袖损伤者禁做",
+        "肘关节疼痛者慎做"
+      ],
+      "injuryFlags": [
+        "shoulder",
+        "elbow"
+      ],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "thumbnail": "/static/actions/bw-pull-up.svg"
+    },
+    {
+      "id": "cable-lat-pulldown",
+      "nameCn": "高位下拉",
+      "nameEn": "Lat pulldown",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "biceps-brachii",
+        "rhomboids"
+      ],
+      "cues": [
+        "坐稳，大腿压在挡垫下，身体略后倾 10–15°",
+        "先下沉肩胛，再把横杆拉至上胸",
+        "回放时控制速度，让背部充分伸展"
+      ],
+      "drivePoints": [
+        "用肘部向下向后带动，感受背阔肌外侧收缩"
+      ],
+      "mistakes": [
+        "后仰过大变成划船",
+        "颈后下拉（对肩不友好）",
+        "回放过快失去张力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 90,
+      "contraindications": [
+        "肩关节活动受限者避免颈后下拉"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "thumbnail": "/static/actions/cable-lat-pulldown.svg"
+    },
+    {
+      "id": "db-row",
+      "nameCn": "哑铃单臂划船",
+      "nameEn": "One-arm dumbbell row",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "biceps-brachii",
+        "trapezius"
+      ],
+      "cues": [
+        "一手一膝支撑于凳上，背部保持中立不塌陷",
+        "哑铃从肩下方垂直拉至髋侧",
+        "顶端肩胛后缩，底部充分伸展"
+      ],
+      "drivePoints": [
+        "想着把肘部拉到身后裤兜位置，而不是把哑铃往上提"
+      ],
+      "mistakes": [
+        "躯干旋转借力",
+        "耸肩",
+        "拉向胸口而非髋侧"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 75,
+      "contraindications": [
+        "下背不适者需降低重量并保持支撑稳定"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "thumbnail": "/static/actions/db-row.svg"
+    },
+    {
+      "id": "bb-row",
+      "nameCn": "杠铃俯身划船",
+      "nameEn": "Barbell bent-over row",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "trapezius",
+        "biceps-brachii"
+      ],
+      "cues": [
+        "屈髋俯身约 45°，背部中立，核心收紧",
+        "杠铃拉向肚脐方向，肘部贴近身体",
+        "顶端停顿，回放控制不砸落"
+      ],
+      "drivePoints": [
+        "用背部发力带动肘部后拉，避免腰部上下起伏"
+      ],
+      "mistakes": [
+        "弓背",
+        "用腰部甩动助力",
+        "拉得太高变成耸肩"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "8-10",
+      "restSec": 90,
+      "contraindications": [
+        "腰椎间盘问题或急性腰痛者禁做"
+      ],
+      "injuryFlags": [
+        "lower_back"
+      ],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "thumbnail": "/static/actions/bb-row.svg"
+    },
+    {
+      "id": "cable-seated-row",
+      "nameCn": "坐姿绳索划船",
+      "nameEn": "Seated cable row",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "rhomboids"
+      ],
+      "secondaryMuscles": [
+        "latissimus-dorsi",
+        "trapezius",
+        "biceps-brachii"
+      ],
+      "cues": [
+        "坐姿挺胸，膝盖微屈，躯干基本垂直",
+        "先肩胛后缩，再屈肘把手柄拉至腹部",
+        "回放时让肩胛充分前伸但不弓背"
+      ],
+      "drivePoints": [
+        "想象把两块肩胛骨夹在一起，再用手肘拉回"
+      ],
+      "mistakes": [
+        "后仰借力",
+        "耸肩",
+        "只有手臂动、肩胛不动"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 75,
+      "contraindications": [
+        "下背不适者减小后仰幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cross-shoulder"
+      ],
+      "thumbnail": "/static/actions/cable-seated-row.svg"
+    },
+    {
+      "id": "band-face-pull",
+      "nameCn": "弹力带面拉",
+      "nameEn": "Band face pull",
+      "equipment": "band",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "trapezius"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "deltoid"
+      ],
+      "cues": [
+        "弹力带固定于面部高度，双手对握",
+        "向面部方向拉，同时外旋使拳心朝上",
+        "肘部高于手腕，末端挤压肩胛"
+      ],
+      "drivePoints": [
+        "感受肩胛骨后缩下沉，而非用手臂硬拉"
+      ],
+      "mistakes": [
+        "耸肩",
+        "肘部下沉变成划船",
+        "腰背后仰借力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "肩部急性疼痛期暂停"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-upper-trap"
+      ],
+      "thumbnail": "/static/actions/band-face-pull.svg"
+    },
+    {
+      "id": "db-reverse-fly",
+      "nameCn": "哑铃俯身飞鸟",
+      "nameEn": "Bent-over reverse fly",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "deltoid"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "trapezius"
+      ],
+      "cues": [
+        "屈髋俯身，背部中立，哑铃置于肩部正下方",
+        "肘部微屈，向两侧展开至与肩同高",
+        "控制下放，不让哑铃自由下落"
+      ],
+      "drivePoints": [
+        "用后束把手臂向两侧打开，不用斜方肌上束耸肩"
+      ],
+      "mistakes": [
+        "用重量过猛导致甩动",
+        "耸肩",
+        "躯干上下起伏"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "下背不适者建议改用俯卧支撑版本"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cross-body"
+      ],
+      "thumbnail": "/static/actions/db-reverse-fly.svg"
+    },
+    {
+      "id": "db-shoulder-press",
+      "nameCn": "哑铃肩推",
+      "nameEn": "Dumbbell shoulder press",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "deltoid"
+      ],
+      "secondaryMuscles": [
+        "triceps-brachii",
+        "trapezius"
+      ],
+      "cues": [
+        "坐姿或站姿，核心收紧，肋骨不外翻",
+        "哑铃从耳侧向上推，肘部略在身体前方",
+        "顶端不锁死肘，下放至大臂与地面平行"
+      ],
+      "drivePoints": [
+        "推起时想象把哑铃推向天花板，肩胛骨随之自然上旋"
+      ],
+      "mistakes": [
+        "腰部过度反弓",
+        "肘部完全外展成 90°",
+        "下放不足就急着上推"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-12",
+      "restSec": 90,
+      "contraindications": [
+        "肩峰撞击或肩袖损伤者慎做",
+        "颈部不适者避免过度仰头"
+      ],
+      "injuryFlags": [
+        "shoulder",
+        "neck"
+      ],
+      "stretchIds": [
+        "st-cross-body"
+      ],
+      "thumbnail": "/static/actions/db-shoulder-press.svg"
+    },
+    {
+      "id": "db-lateral-raise",
+      "nameCn": "哑铃侧平举",
+      "nameEn": "Dumbbell lateral raise",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "deltoid"
+      ],
+      "secondaryMuscles": [
+        "trapezius"
+      ],
+      "cues": [
+        "站姿微屈膝，哑铃置于体侧",
+        "肘部微屈，向侧上方抬起至与肩同高",
+        "小指略高于拇指，控制下放"
+      ],
+      "drivePoints": [
+        "用肘部带动小臂抬起，肩部保持下沉"
+      ],
+      "mistakes": [
+        "耸肩",
+        "摆动躯干借力",
+        "抬过肩高造成撞击"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "肩峰撞击者控制在肩高以下"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cross-body"
+      ],
+      "thumbnail": "/static/actions/db-lateral-raise.svg"
+    },
+    {
+      "id": "band-external-rotation",
+      "nameCn": "弹力带肩外旋",
+      "nameEn": "Band external rotation",
+      "equipment": "band",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "deltoid"
+      ],
+      "secondaryMuscles": [
+        "rhomboids"
+      ],
+      "cues": [
+        "上臂贴身屈肘 90°，弹力带固定于体侧",
+        "保持肘部贴住躯干，小臂向外旋转",
+        "缓慢回到起始位，全程控制"
+      ],
+      "drivePoints": [
+        "只让肩关节旋转，躯干与肘部位置不动"
+      ],
+      "mistakes": [
+        "肘部离开身体",
+        "用躯干旋转代偿",
+        "弹力带阻力过大"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 45,
+      "contraindications": [
+        "肩部急性炎症期暂停"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cross-body"
+      ],
+      "thumbnail": "/static/actions/band-external-rotation.svg"
+    },
+    {
+      "id": "db-curl",
+      "nameCn": "哑铃弯举",
+      "nameEn": "Dumbbell biceps curl",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "biceps-brachii"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "站姿，上臂贴住躯干，肘部固定在体侧",
+        "屈肘将哑铃举至肩前，顶端收缩 1 秒",
+        "下放至手臂接近伸直，保持张力"
+      ],
+      "drivePoints": [
+        "想象把小臂旋后并向上卷，肘部不前后移动"
+      ],
+      "mistakes": [
+        "甩动躯干借力",
+        "肘部前移",
+        "下放太快失去控制"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 60,
+      "contraindications": [
+        "肘关节或腕关节疼痛时减低重量"
+      ],
+      "injuryFlags": [
+        "wrist",
+        "elbow"
+      ],
+      "stretchIds": [
+        "st-wall-biceps"
+      ],
+      "thumbnail": "/static/actions/db-curl.svg"
+    },
+    {
+      "id": "db-hammer-curl",
+      "nameCn": "锤式弯举",
+      "nameEn": "Hammer curl",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "biceps-brachii"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "对握哑铃（拳心相对），上臂贴身",
+        "屈肘举至肩前，手腕保持中立",
+        "顶端停顿后缓慢下放"
+      ],
+      "drivePoints": [
+        "保持拇指朝上，感受肱肌与前臂参与"
+      ],
+      "mistakes": [
+        "手腕过度屈伸",
+        "耸肩",
+        "身体前后摆动"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 60,
+      "contraindications": [
+        "腕部疼痛者减小重量"
+      ],
+      "injuryFlags": [
+        "wrist"
+      ],
+      "stretchIds": [
+        "st-wall-biceps"
+      ],
+      "thumbnail": "/static/actions/db-hammer-curl.svg"
+    },
+    {
+      "id": "cable-triceps-pushdown",
+      "nameCn": "绳索下压",
+      "nameEn": "Cable triceps pushdown",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "triceps-brachii"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "站姿略前倾，上臂夹紧体侧，肘部固定",
+        "向下伸肘至手臂伸直，末端外旋分开绳索",
+        "控制回放至肘约 90°"
+      ],
+      "drivePoints": [
+        "只做伸肘，上臂全程不动"
+      ],
+      "mistakes": [
+        "肘部外张或前移",
+        "用体重下压",
+        "回放过快"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "肘关节疼痛者减小负荷"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-overhead-triceps"
+      ],
+      "thumbnail": "/static/actions/cable-triceps-pushdown.svg"
+    },
+    {
+      "id": "db-overhead-triceps-ext",
+      "nameCn": "哑铃颈后臂屈伸",
+      "nameEn": "Overhead dumbbell triceps extension",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "triceps-brachii"
+      ],
+      "secondaryMuscles": [
+        "deltoid"
+      ],
+      "cues": [
+        "双手托住一只哑铃举过头顶，上臂贴近耳侧",
+        "屈肘下放哑铃至头后，肘部朝向天花板",
+        "伸肘还原，上臂位置不变"
+      ],
+      "drivePoints": [
+        "保持肘部收紧，用三头肌伸直手臂"
+      ],
+      "mistakes": [
+        "肘部外张",
+        "腰部反弓",
+        "重量过大导致失控"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 75,
+      "contraindications": [
+        "肘关节不适者改用下压类动作"
+      ],
+      "injuryFlags": [
+        "elbow"
+      ],
+      "stretchIds": [
+        "st-overhead-triceps"
+      ],
+      "thumbnail": "/static/actions/db-overhead-triceps-ext.svg"
+    },
+    {
+      "id": "bw-crunch",
+      "nameCn": "卷腹",
+      "nameEn": "Crunch",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "external-oblique"
+      ],
+      "cues": [
+        "仰卧屈膝，双脚踩地，下背轻贴地面",
+        "呼气时胸椎屈曲，肩胛骨离开地面即可",
+        "双手交叉放胸前或轻托头侧，不用力拽头"
+      ],
+      "drivePoints": [
+        "想着把肋骨拉向骨盆，而不是把身体抬得很高"
+      ],
+      "mistakes": [
+        "用手拽头",
+        "下背离地",
+        "脖子前伸用力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "15-20",
+      "restSec": 45,
+      "contraindications": [
+        "腰椎间盘突出或颈部不适者慎做"
+      ],
+      "injuryFlags": [
+        "lower_back",
+        "neck"
+      ],
+      "stretchIds": [
+        "st-cobra"
+      ],
+      "thumbnail": "/static/actions/bw-crunch.svg"
+    },
+    {
+      "id": "bw-plank",
+      "nameCn": "平板支撑",
+      "nameEn": "Plank",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "external-oblique",
+        "erector-spinae"
+      ],
+      "cues": [
+        "肘部位于肩正下方，前臂贴地",
+        "头、躯干、骨盆、脚跟呈一条直线",
+        "收紧臀部与腹部，保持均匀呼吸"
+      ],
+      "drivePoints": [
+        "想象肋骨与骨盆相互靠近，同时把地面推开"
+      ],
+      "mistakes": [
+        "塌腰",
+        "臀部过高",
+        "憋气"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "30-60s",
+      "restSec": 45,
+      "contraindications": [
+        "肩部不适者可改为跪姿支撑"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cobra"
+      ],
+      "thumbnail": "/static/actions/bw-plank.svg"
+    },
+    {
+      "id": "bw-hanging-leg-raise",
+      "nameCn": "悬垂举腿",
+      "nameEn": "Hanging leg raise",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 3,
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "external-oblique",
+        "latissimus-dorsi"
+      ],
+      "cues": [
+        "悬垂握杠，肩胛主动下沉稳定",
+        "先骨盆后倾，再把腿抬至水平或更高",
+        "控制下放，避免身体摆荡"
+      ],
+      "drivePoints": [
+        "用腹部把骨盆卷起来，而不是靠髋屈肌甩腿"
+      ],
+      "mistakes": [
+        "摆荡借力",
+        "只屈髋不卷骨盆",
+        "耸肩悬垂"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-12",
+      "restSec": 75,
+      "contraindications": [
+        "肩关节不稳、下背或腰椎问题者禁做"
+      ],
+      "injuryFlags": [
+        "shoulder",
+        "lower_back"
+      ],
+      "stretchIds": [
+        "st-cobra"
+      ],
+      "thumbnail": "/static/actions/bw-hanging-leg-raise.svg"
+    },
+    {
+      "id": "bw-dead-bug",
+      "nameCn": "死虫式",
+      "nameEn": "Dead bug",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "external-oblique"
+      ],
+      "secondaryMuscles": [
+        "rectus-abdominis",
+        "erector-spinae"
+      ],
+      "cues": [
+        "仰卧，双臂指向天花板，髋膝各屈 90°",
+        "下背轻贴地面，缓慢伸出对侧手脚",
+        "还原后再换另一侧，全程控制"
+      ],
+      "drivePoints": [
+        "保持腰椎稳定贴地，四肢移动而躯干不动"
+      ],
+      "mistakes": [
+        "下背拱起离地",
+        "动作过快",
+        "憋气"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-10/侧",
+      "restSec": 45,
+      "contraindications": [
+        "腰部急性疼痛期暂停"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cat-cow"
+      ],
+      "thumbnail": "/static/actions/bw-dead-bug.svg"
+    },
+    {
+      "id": "bb-hip-thrust",
+      "nameCn": "杠铃臀推",
+      "nameEn": "Barbell hip thrust",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "cues": [
+        "上背靠凳，杠铃置于髋部，双脚与肩同宽",
+        "收紧腹部，向上伸髋至躯干与大腿成一直线",
+        "顶点夹紧臀部 1 秒，再缓慢下放"
+      ],
+      "drivePoints": [
+        "用臀部把髋部顶起来，不要靠腰部反弓"
+      ],
+      "mistakes": [
+        "过度伸腰代替伸髋",
+        "膝盖内扣",
+        "下放不充分"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "8-12",
+      "restSec": 90,
+      "contraindications": [
+        "髋部或下背疼痛者先做无负重版本"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-pigeon",
+        "st-figure4"
+      ],
+      "thumbnail": "/static/actions/bb-hip-thrust.svg"
+    },
+    {
+      "id": "band-lateral-walk",
+      "nameCn": "弹力带侧向行走",
+      "nameEn": "Band lateral walk",
+      "equipment": "band",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gluteus-medius"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "cues": [
+        "弹力带套于膝上或踝部，屈髋微蹲",
+        "向一侧横向迈步，脚尖朝前",
+        "保持躯干稳定，步幅均匀"
+      ],
+      "drivePoints": [
+        "感受臀部外侧发力，膝盖始终向外顶住弹力带"
+      ],
+      "mistakes": [
+        "左右摇摆",
+        "膝盖内扣",
+        "步幅过大失去控制"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12步/侧",
+      "restSec": 45,
+      "contraindications": [
+        "髋或膝疼痛时减小阻力"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-figure4"
+      ],
+      "thumbnail": "/static/actions/band-lateral-walk.svg"
+    },
+    {
+      "id": "db-bulgarian-split-squat",
+      "nameCn": "保加利亚分腿蹲",
+      "nameEn": "Bulgarian split squat",
+      "equipment": "dumbbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "gluteus-medius",
+        "hamstrings"
+      ],
+      "cues": [
+        "后脚搭于凳上，前脚距凳约一大步",
+        "躯干保持直立，垂直下蹲至前腿大腿约平行地面",
+        "前脚全脚掌踩实，膝盖与脚尖同向"
+      ],
+      "drivePoints": [
+        "重心压在前腿，用前腿蹬地起身"
+      ],
+      "mistakes": [
+        "前脚离凳太近导致膝盖过度前移",
+        "膝盖内扣",
+        "躯干过度前倾"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-10/侧",
+      "restSec": 90,
+      "contraindications": [
+        "膝关节或踝关节不稳者慎做"
+      ],
+      "injuryFlags": [
+        "knee",
+        "ankle"
+      ],
+      "stretchIds": [
+        "st-quad-stretch",
+        "st-figure4"
+      ],
+      "thumbnail": "/static/actions/db-bulgarian-split-squat.svg"
+    },
+    {
+      "id": "bb-back-squat",
+      "nameCn": "杠铃深蹲",
+      "nameEn": "Barbell back squat",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 3,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "hamstrings",
+        "erector-spinae"
+      ],
+      "cues": [
+        "杠铃置于斜方肌上部，双脚与肩同宽略外展",
+        "屈髋屈膝同时下蹲，膝盖与脚尖同向",
+        "下蹲至大腿约平行地面，全脚掌发力站起"
+      ],
+      "drivePoints": [
+        "想象把地面向两侧撑开，起身时髋膝同步伸展"
+      ],
+      "mistakes": [
+        "膝盖内扣",
+        "弓背",
+        "脚跟离地"
+      ],
+      "defaultSets": 4,
+      "defaultReps": "6-10",
+      "restSec": 120,
+      "contraindications": [
+        "膝关节损伤者需在专业指导下进行",
+        "下背不适者改用箱式深蹲"
+      ],
+      "injuryFlags": [
+        "knee"
+      ],
+      "stretchIds": [
+        "st-quad-stretch"
+      ],
+      "thumbnail": "/static/actions/bb-back-squat.svg"
+    },
+    {
+      "id": "machine-leg-press",
+      "nameCn": "腿举",
+      "nameEn": "Leg press",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "hamstrings"
+      ],
+      "cues": [
+        "背部与臀部贴紧靠垫，下背不离开",
+        "双脚与肩同宽踩于踏板中部",
+        "下放至膝关节约 90°，再蹬起但不锁死膝"
+      ],
+      "drivePoints": [
+        "用全脚掌推，注意力放在大腿前侧"
+      ],
+      "mistakes": [
+        "下放过深使骨盆后卷",
+        "膝盖内扣",
+        "顶端锁死膝关节"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-15",
+      "restSec": 90,
+      "contraindications": [
+        "膝关节疼痛者减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-quad-stretch",
+        "st-seated-hamstring"
+      ],
+      "thumbnail": "/static/actions/machine-leg-press.svg"
+    },
+    {
+      "id": "bb-rdl",
+      "nameCn": "罗马尼亚硬拉",
+      "nameEn": "Romanian deadlift",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "erector-spinae"
+      ],
+      "cues": [
+        "站姿握杠，膝盖微屈并保持角度不变",
+        "屈髋向后推臀，杠铃贴腿下放至小腿中段",
+        "感受到大腿后侧牵拉后，伸髋站起"
+      ],
+      "drivePoints": [
+        "想象用臀部把身后的门关上，背部全程中立"
+      ],
+      "mistakes": [
+        "弓背下放",
+        "把动作做成深蹲",
+        "杠铃远离身体"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-12",
+      "restSec": 90,
+      "contraindications": [
+        "下背或腘绳肌急性拉伤期禁做"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-seated-hamstring"
+      ],
+      "thumbnail": "/static/actions/bb-rdl.svg"
+    },
+    {
+      "id": "bb-deadlift",
+      "nameCn": "硬拉",
+      "nameEn": "Deadlift",
+      "equipment": "barbell",
+      "category": "strength",
+      "difficulty": 3,
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "erector-spinae",
+        "latissimus-dorsi"
+      ],
+      "cues": [
+        "杠铃贴近小腿，屈髋屈膝握住杠铃",
+        "挺胸收背，用腿部蹬地同时伸髋起杠",
+        "杠铃贴身上行，站直后髋膝同时复位下放"
+      ],
+      "drivePoints": [
+        "起杠前先绷紧背阔肌与核心，把杠铃拉向身体"
+      ],
+      "mistakes": [
+        "弓背起杠",
+        "杠铃远离身体",
+        "用腰代替腿发力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "5-8",
+      "restSec": 150,
+      "contraindications": [
+        "腰椎问题者禁做",
+        "无技术指导时不宜用大重量"
+      ],
+      "injuryFlags": [
+        "lower_back"
+      ],
+      "stretchIds": [
+        "st-seated-hamstring",
+        "st-cat-cow"
+      ],
+      "thumbnail": "/static/actions/bb-deadlift.svg"
+    },
+    {
+      "id": "machine-calf-raise",
+      "nameCn": "站姿提踵",
+      "nameEn": "Standing calf raise",
+      "equipment": "machine",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gastrocnemius-soleus"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "前脚掌踩于踏板边缘，脚跟悬空",
+        "脚跟下沉感受小腿牵拉，再踮起至最高点",
+        "顶端停顿 1 秒，缓慢下放"
+      ],
+      "drivePoints": [
+        "用前脚掌发力，全程控制不弹震"
+      ],
+      "mistakes": [
+        "弹震借力",
+        "幅度过小",
+        "膝盖锁死"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-20",
+      "restSec": 60,
+      "contraindications": [
+        "跟腱炎或踝关节不稳者控制负荷"
+      ],
+      "injuryFlags": [
+        "knee",
+        "ankle"
+      ],
+      "stretchIds": [
+        "st-calf-wall"
+      ],
+      "thumbnail": "/static/actions/machine-calf-raise.svg"
+    },
+    {
+      "id": "st-doorway-chest",
+      "nameCn": "门框胸部拉伸",
+      "nameEn": "Doorway chest stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "deltoid"
+      ],
+      "cues": [
+        "前臂贴门框，肘部略高于肩",
+        "同侧脚向前迈一小步，躯干缓慢前移",
+        "感受胸前牵拉后保持均匀呼吸，不弹震"
+      ],
+      "drivePoints": [
+        "把胸口向前送，而不是把肩膀往前耸"
+      ],
+      "mistakes": [
+        "拉伸到疼痛程度",
+        "耸肩",
+        "腰部代偿反弓"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "肩关节前侧有急性疼痛时暂停"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-doorway-chest.svg"
+    },
+    {
+      "id": "st-overhead-lat",
+      "nameCn": "过头背阔肌拉伸",
+      "nameEn": "Overhead lat stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "trapezius"
+      ],
+      "cues": [
+        "双手扶住固定物，身体后撤屈髋",
+        "手臂伸直、背部中立，臀部向后坐",
+        "感受体侧从腋下到腰部的牵拉"
+      ],
+      "drivePoints": [
+        "用臀部后坐制造牵拉，不用弓背硬压"
+      ],
+      "mistakes": [
+        "弓背",
+        "耸肩",
+        "憋气"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "肩关节活动受限者减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-overhead-lat.svg"
+    },
+    {
+      "id": "st-upper-trap",
+      "nameCn": "上斜方肌拉伸",
+      "nameEn": "Upper trap stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "trapezius"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "坐姿或站姿，脊柱保持中立",
+        "一手轻扶头侧向同侧倾，另一侧肩膀下沉",
+        "保持 20–30 秒，换边"
+      ],
+      "drivePoints": [
+        "用耳朵靠向肩膀，不主动用力拽头"
+      ],
+      "mistakes": [
+        "用力过猛拉扯颈椎",
+        "躯干侧倾代偿"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "颈椎病急性期不建议自行拉伸"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-upper-trap.svg"
+    },
+    {
+      "id": "st-cross-shoulder",
+      "nameCn": "跨肩背部拉伸",
+      "nameEn": "Cross-body shoulder stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "rhomboids"
+      ],
+      "secondaryMuscles": [
+        "deltoid"
+      ],
+      "cues": [
+        "一臂横过胸前，另一手扶住其肘部",
+        "把手臂向身体方向轻压，肩膀下沉",
+        "保持 20–30 秒，换边"
+      ],
+      "drivePoints": [
+        "保持肩膀远离耳朵，感受肩胛骨之间被拉开"
+      ],
+      "mistakes": [
+        "耸肩",
+        "扭转躯干代偿",
+        "用力过猛"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "肩关节术后或急性损伤期遵医嘱"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-cross-shoulder.svg"
+    },
+    {
+      "id": "st-cat-cow",
+      "nameCn": "猫牛式",
+      "nameEn": "Cat-cow",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "erector-spinae"
+      ],
+      "secondaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "cues": [
+        "四点跪姿，手在肩下、膝在髋下",
+        "吸气塌腰抬头，呼气拱背低头",
+        "动作缓慢，每个方向停留 2–3 秒"
+      ],
+      "drivePoints": [
+        "用呼吸带动脊柱逐节活动，而不是只动腰"
+      ],
+      "mistakes": [
+        "动作过快",
+        "手肘锁死",
+        "憋气"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "腕关节不适者可用拳支撑"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-cat-cow.svg"
+    },
+    {
+      "id": "st-child-pose",
+      "nameCn": "婴儿式",
+      "nameEn": "Child's pose",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "erector-spinae"
+      ],
+      "secondaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "cues": [
+        "跪坐，臀部坐向脚跟，上体前俯",
+        "双臂向前伸展，额头轻触地面",
+        "保持深呼吸 30 秒，感受背部放松"
+      ],
+      "drivePoints": [
+        "让呼吸把肋骨向背后撑开"
+      ],
+      "mistakes": [
+        "臀部离脚跟过高",
+        "肩部紧张上耸"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "膝关节屈曲受限者可在大腿下垫毛巾"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-child-pose.svg"
+    },
+    {
+      "id": "st-cross-body",
+      "nameCn": "三角肌后束拉伸",
+      "nameEn": "Cross-body rear delt stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "deltoid"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "一臂伸直横过胸前",
+        "另一手轻压上臂，使手臂更贴近胸口",
+        "肩膀下沉，保持 20–30 秒后换边"
+      ],
+      "drivePoints": [
+        "保持手臂伸直，感受肩后侧被拉长"
+      ],
+      "mistakes": [
+        "耸肩",
+        "屈肘夹紧变成胸前拉伸"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "肩关节急性疼痛期暂停"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-cross-body.svg"
+    },
+    {
+      "id": "st-wall-biceps",
+      "nameCn": "靠墙肱二头肌拉伸",
+      "nameEn": "Wall biceps stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "biceps-brachii"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "侧对墙站立，手掌贴墙、手指朝下",
+        "身体缓慢向对侧转动，肩膀保持下沉",
+        "感受上臂前侧牵拉，保持 20–30 秒"
+      ],
+      "drivePoints": [
+        "手掌贴紧墙面，用身体转动制造牵拉"
+      ],
+      "mistakes": [
+        "耸肩",
+        "肘部弯曲",
+        "转动过猛"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "肘关节或腕关节疼痛时减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-wall-biceps.svg"
+    },
+    {
+      "id": "st-overhead-triceps",
+      "nameCn": "过头肱三头肌拉伸",
+      "nameEn": "Overhead triceps stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "triceps-brachii"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "一臂上举，屈肘把手掌放于颈后",
+        "另一手轻扶其肘部向后向下压",
+        "保持躯干直立，20–30 秒后换边"
+      ],
+      "drivePoints": [
+        "肘部指向天花板，感受上臂后侧被拉长"
+      ],
+      "mistakes": [
+        "腰部反弓",
+        "用力过猛压肘",
+        "耸肩"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "肘关节疼痛者减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-overhead-triceps.svg"
+    },
+    {
+      "id": "st-cobra",
+      "nameCn": "眼镜蛇式",
+      "nameEn": "Cobra stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "external-oblique"
+      ],
+      "cues": [
+        "俯卧，双手放于肩下方",
+        "轻推地面抬起胸部，骨盆贴地",
+        "保持 20–30 秒，均匀呼吸后缓慢落下"
+      ],
+      "drivePoints": [
+        "用胸椎伸展制造腹部牵拉，不要用手臂硬撑到底"
+      ],
+      "mistakes": [
+        "腰部过度挤压",
+        "耸肩",
+        "抬头过高"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "腰椎问题者需减小幅度或改做侧卧拉伸"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-cobra.svg"
+    },
+    {
+      "id": "st-side-bend",
+      "nameCn": "侧屈拉伸",
+      "nameEn": "Side bend stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "external-oblique"
+      ],
+      "secondaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "cues": [
+        "站姿双脚与肩同宽，一手叉腰",
+        "另一臂上举过头，向对侧侧屈",
+        "保持骨盆中立，20–30 秒后换边"
+      ],
+      "drivePoints": [
+        "用上举手臂带动躯干侧弯，感受体侧拉伸"
+      ],
+      "mistakes": [
+        "骨盆侧移",
+        "躯干旋转",
+        "憋气"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 25,
+      "restSec": 15,
+      "contraindications": [
+        "腰部急性疼痛期慎做"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-side-bend.svg"
+    },
+    {
+      "id": "st-pigeon",
+      "nameCn": "鸽子式",
+      "nameEn": "Pigeon pose",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "cues": [
+        "前腿屈膝置于身前，小腿横向摆放",
+        "后腿向后伸展，髋部保持正对前方",
+        "上体缓慢前俯，保持 30 秒后换边"
+      ],
+      "drivePoints": [
+        "让臀部下沉而不是用上体硬压"
+      ],
+      "mistakes": [
+        "髋部歪斜",
+        "前膝压力过大",
+        "动作过猛"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "膝关节不适者可在臀部下方垫瑜伽砖"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-pigeon.svg"
+    },
+    {
+      "id": "st-figure4",
+      "nameCn": "4 字臀部拉伸",
+      "nameEn": "Figure-four stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "secondaryMuscles": [
+        "gluteus-medius"
+      ],
+      "cues": [
+        "仰卧屈膝，一侧脚踝搭在对侧膝上",
+        "双手抱住下方大腿向胸前拉",
+        "保持 30 秒，换边"
+      ],
+      "drivePoints": [
+        "感受臀部外侧被拉开，尾骨保持贴地"
+      ],
+      "mistakes": [
+        "腰部离地拱起",
+        "用力拽膝",
+        "憋气"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "髋关节置换术后遵医嘱"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-figure4.svg"
+    },
+    {
+      "id": "st-quad-stretch",
+      "nameCn": "站姿股四头肌拉伸",
+      "nameEn": "Standing quad stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "单腿站立，可扶墙保持平衡",
+        "另一手握住脚踝向臀部拉",
+        "膝盖朝下，骨盆中立，保持 30 秒后换边"
+      ],
+      "drivePoints": [
+        "把髋部向前送，感受大腿前侧拉伸"
+      ],
+      "mistakes": [
+        "腰部反弓",
+        "膝盖外翻",
+        "用力过猛"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "膝关节疼痛者减小屈膝幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-quad-stretch.svg"
+    },
+    {
+      "id": "st-seated-hamstring",
+      "nameCn": "坐姿腘绳肌拉伸",
+      "nameEn": "Seated hamstring stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "erector-spinae"
+      ],
+      "cues": [
+        "坐姿一腿伸直，另一腿屈膝",
+        "背部保持中立，从髋部向前俯身",
+        "感受大腿后侧牵拉，保持 30 秒后换边"
+      ],
+      "drivePoints": [
+        "从髋关节折叠，而不是弓背去够脚尖"
+      ],
+      "mistakes": [
+        "弓背",
+        "膝盖锁死过伸",
+        "弹震"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "腘绳肌急性拉伤期禁做"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-seated-hamstring.svg"
+    },
+    {
+      "id": "st-calf-wall",
+      "nameCn": "靠墙小腿拉伸",
+      "nameEn": "Wall calf stretch",
+      "equipment": "bodyweight",
+      "category": "stretch",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gastrocnemius-soleus"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "双手扶墙，前腿屈膝、后腿伸直",
+        "后脚跟踩实地面，身体重心前移",
+        "感受小腿后侧牵拉，保持 30 秒后换边"
+      ],
+      "drivePoints": [
+        "后脚跟不能离地，脚尖朝正前方"
+      ],
+      "mistakes": [
+        "后脚跟离地",
+        "脚尖外撇",
+        "弹震"
+      ],
+      "defaultSets": 2,
+      "defaultDurationSec": 30,
+      "restSec": 15,
+      "contraindications": [
+        "跟腱急性损伤期禁做"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [],
+      "thumbnail": "/static/actions/st-calf-wall.svg"
+    },
+    {
+      "id": "bw-glute-bridge",
+      "nameCn": "臀桥",
+      "nameEn": "Glute bridge",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "cues": [
+        "仰卧屈膝，双脚与肩同宽踩实地面",
+        "收紧腹部，臀部发力抬髋至躯干与大腿成直线",
+        "顶端夹紧臀部 1 秒，缓慢下放"
+      ],
+      "drivePoints": [
+        "用臀部顶髋，而不是用腰部反弓"
+      ],
+      "mistakes": [
+        "过度伸腰",
+        "膝盖内扣",
+        "抬髋幅度不足"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "12-15",
+      "restSec": 60,
+      "contraindications": [
+        "髋部或下背疼痛时减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-pigeon",
+        "st-figure4"
+      ],
+      "thumbnail": "/static/actions/bw-glute-bridge.svg"
+    },
+    {
+      "id": "bw-squat",
+      "nameCn": "自重深蹲",
+      "nameEn": "Bodyweight squat",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "hamstrings"
+      ],
+      "cues": [
+        "双脚与肩同宽，脚尖略外展",
+        "屈髋屈膝下蹲至大腿约平行地面",
+        "全脚掌发力站起，膝盖与脚尖同向"
+      ],
+      "drivePoints": [
+        "想象把地面向两侧撑开，重心落在足中"
+      ],
+      "mistakes": [
+        "膝盖内扣",
+        "脚跟离地",
+        "弓背"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "15-20",
+      "restSec": 60,
+      "contraindications": [
+        "膝关节疼痛者减小下蹲幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-quad-stretch"
+      ],
+      "thumbnail": "/static/actions/bw-squat.svg"
+    },
+    {
+      "id": "bw-split-squat",
+      "nameCn": "自重分腿蹲",
+      "nameEn": "Bodyweight split squat",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "gluteus-medius"
+      ],
+      "cues": [
+        "前后脚站距约一大步，躯干保持直立",
+        "垂直下蹲至前腿大腿接近平行地面",
+        "前脚全脚掌蹬地起身"
+      ],
+      "drivePoints": [
+        "重心压在前脚，躯干不要前后晃"
+      ],
+      "mistakes": [
+        "前膝内扣",
+        "步幅过小",
+        "后脚过度发力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12/侧",
+      "restSec": 60,
+      "contraindications": [
+        "膝盖或踝关节不稳者扶墙完成"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-quad-stretch",
+        "st-figure4"
+      ],
+      "thumbnail": "/static/actions/bw-split-squat.svg"
+    },
+    {
+      "id": "bw-calf-raise",
+      "nameCn": "站姿提踵",
+      "nameEn": "Standing calf raise (bodyweight)",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "gastrocnemius-soleus"
+      ],
+      "secondaryMuscles": [],
+      "cues": [
+        "前脚掌踩在台阶边缘，脚跟悬空",
+        "脚跟下沉至感牵拉，再踮起至最高点",
+        "顶端停顿 1 秒，缓慢下放"
+      ],
+      "drivePoints": [
+        "全幅度、顶峰停顿，不要弹震"
+      ],
+      "mistakes": [
+        "弹震借力",
+        "幅度过小",
+        "膝盖弯曲借力"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "15-20",
+      "restSec": 45,
+      "contraindications": [
+        "跟腱疼痛者控制幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-calf-wall"
+      ],
+      "thumbnail": "/static/actions/bw-calf-raise.svg"
+    },
+    {
+      "id": "bw-inverted-row",
+      "nameCn": "反向划船",
+      "nameEn": "Inverted row",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 2,
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "biceps-brachii"
+      ],
+      "cues": [
+        "双手握低杠或桌沿，身体后仰成直线",
+        "收紧核心，用背部把胸口拉向杠",
+        "缓慢下放至手臂伸直，保持身体不塌"
+      ],
+      "drivePoints": [
+        "先收肩胛再屈肘，想着把杠拉向胸骨"
+      ],
+      "mistakes": [
+        "塌腰挺胯",
+        "耸肩",
+        "只用手臂拉"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "8-12",
+      "restSec": 75,
+      "contraindications": [
+        "肩关节疼痛者减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "thumbnail": "/static/actions/bw-inverted-row.svg"
+    },
+    {
+      "id": "bw-superman",
+      "nameCn": "超人式",
+      "nameEn": "Superman",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "erector-spinae"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus",
+        "trapezius"
+      ],
+      "cues": [
+        "俯卧，双臂前伸、双腿伸直",
+        "同时抬起手臂、胸与腿，臀部收紧",
+        "停留 2 秒后缓慢放下"
+      ],
+      "drivePoints": [
+        "用背部与臀部同时发力，颈部保持中立"
+      ],
+      "mistakes": [
+        "仰头过度",
+        "憋气",
+        "抬得过高挤压腰椎"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-12",
+      "restSec": 45,
+      "contraindications": [
+        "腰椎不适者减小抬起幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-cat-cow",
+        "st-child-pose"
+      ],
+      "thumbnail": "/static/actions/bw-superman.svg"
+    },
+    {
+      "id": "bw-bench-dip",
+      "nameCn": "凳上臂屈伸",
+      "nameEn": "Bench dip",
+      "equipment": "bodyweight",
+      "category": "strength",
+      "difficulty": 1,
+      "primaryMuscles": [
+        "triceps-brachii"
+      ],
+      "secondaryMuscles": [
+        "deltoid"
+      ],
+      "cues": [
+        "双手撑于身后凳沿，指尖朝前",
+        "屈肘下沉至肘约 90°，贴近凳沿下放",
+        "伸肘推起，肩部保持下沉"
+      ],
+      "drivePoints": [
+        "用肱三头肌把身体推起，肩胛不耸起"
+      ],
+      "mistakes": [
+        "耸肩前顶",
+        "下沉过深",
+        "身体离凳过远"
+      ],
+      "defaultSets": 3,
+      "defaultReps": "10-15",
+      "restSec": 60,
+      "contraindications": [
+        "肩前侧疼痛者禁做",
+        "腕部不适者减小幅度"
+      ],
+      "injuryFlags": [],
+      "stretchIds": [
+        "st-overhead-triceps"
+      ],
+      "thumbnail": "/static/actions/bw-bench-dip.svg"
+    }
+  ]
+}

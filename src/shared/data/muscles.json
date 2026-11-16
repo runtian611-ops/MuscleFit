@@ -1,0 +1,635 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-16",
+  "sourceNote": "依据 docs/muscle_knowledge_base.md §4 与 §7；解剖学名词取自《运动解剖学图谱》与 Gray's Anatomy 4th，训练学参数取自 NSCA-CSCS 4th 与 ACE 5th。",
+  "muscles": [
+    {
+      "id": "pectoralis-major",
+      "nameCn": "胸大肌",
+      "nameEn": "Pectoralis major",
+      "nameLat": "Musculus pectoralis major",
+      "region": "chest",
+      "views": [
+        "front"
+      ],
+      "hotspotId": "hs-pectoralis-major",
+      "location": "胸前壁浅层，覆盖胸廓前上部",
+      "origin": "锁骨内侧半、胸骨前面、第1–6肋软骨、腹外斜肌腱膜",
+      "insertion": "肱骨大结节嵴",
+      "actions": [
+        "肩关节内收",
+        "内旋",
+        "水平内收",
+        "锁骨部协助肩屈"
+      ],
+      "synergists": [
+        "deltoid",
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "rhomboids",
+        "trapezius"
+      ],
+      "exerciseIds": [
+        "bb-bench-press",
+        "db-bench-press",
+        "cable-fly",
+        "bw-push-up"
+      ],
+      "stretchIds": [
+        "st-doorway-chest"
+      ],
+      "cautions": [
+        "卧推时肩胛骨后缩下沉，避免肩前顶",
+        "肩袖损伤者慎做深度杠铃卧推",
+        "上斜角度建议 30° 左右"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "latissimus-dorsi",
+      "nameCn": "背阔肌",
+      "nameEn": "Latissimus dorsi",
+      "nameLat": "Musculus latissimus dorsi",
+      "region": "back",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-latissimus-dorsi",
+      "location": "腰背下部与侧胸壁浅层，呈扇形上行",
+      "origin": "第7–12胸椎棘突、全部腰椎棘突、髂嵴后部、下3–4肋",
+      "insertion": "肱骨结节间沟",
+      "actions": [
+        "肩关节伸展",
+        "内收",
+        "内旋"
+      ],
+      "synergists": [
+        "trapezius",
+        "rhomboids"
+      ],
+      "antagonists": [
+        "deltoid"
+      ],
+      "exerciseIds": [
+        "bw-inverted-row",
+        "bw-pull-up",
+        "cable-lat-pulldown",
+        "db-row",
+        "bb-row"
+      ],
+      "stretchIds": [
+        "st-overhead-lat"
+      ],
+      "cautions": [
+        "引体向上避免耸肩借力",
+        "下背不适者慎做俯身划船"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "trapezius",
+      "nameCn": "斜方肌",
+      "nameEn": "Trapezius",
+      "nameLat": "Musculus trapezius",
+      "region": "back",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-trapezius",
+      "location": "项部与背上部浅层，呈斜方形",
+      "origin": "枕外隆凸、项韧带、第7颈椎与全部胸椎棘突",
+      "insertion": "锁骨外侧1/3、肩峰、肩胛冈",
+      "actions": [
+        "上束：肩胛骨上提",
+        "中束：肩胛骨后缩",
+        "下束：肩胛骨下降"
+      ],
+      "synergists": [
+        "rhomboids"
+      ],
+      "antagonists": [
+        "pectoralis-major"
+      ],
+      "exerciseIds": [
+        "bw-superman",
+        "band-face-pull",
+        "cable-seated-row",
+        "db-shoulder-press"
+      ],
+      "stretchIds": [
+        "st-upper-trap"
+      ],
+      "cautions": [
+        "久坐人群上束易紧张，训练前先放松",
+        "肩胛后缩勿过度挺腰代偿"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "rhomboids",
+      "nameCn": "菱形肌",
+      "nameEn": "Rhomboids",
+      "nameLat": "Musculi rhomboidei",
+      "region": "back",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-rhomboids",
+      "location": "斜方肌深层，位于肩胛骨内侧缘与脊柱之间",
+      "origin": "第6–7颈椎与第1–4胸椎棘突",
+      "insertion": "肩胛骨内侧缘",
+      "actions": [
+        "肩胛骨后缩",
+        "肩胛骨下回旋"
+      ],
+      "synergists": [
+        "trapezius"
+      ],
+      "antagonists": [
+        "pectoralis-major"
+      ],
+      "exerciseIds": [
+        "bw-inverted-row",
+        "cable-seated-row",
+        "db-row",
+        "band-face-pull"
+      ],
+      "stretchIds": [
+        "st-cross-shoulder"
+      ],
+      "cautions": [
+        "圆肩者应以肩胛后缩训练为主，而非一味挺胸"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "erector-spinae",
+      "nameCn": "竖脊肌",
+      "nameEn": "Erector spinae",
+      "nameLat": "Musculus erector spinae",
+      "region": "back",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-erector-spinae",
+      "location": "脊柱两侧纵行肌柱，自骶部延伸至枕部",
+      "origin": "骶骨背面、髂嵴后部、腰椎棘突及胸腰筋膜",
+      "insertion": "肋骨角、椎骨横突与棘突、颞骨乳突",
+      "actions": [
+        "脊柱伸展",
+        "侧屈",
+        "维持躯干直立"
+      ],
+      "synergists": [
+        "rectus-abdominis"
+      ],
+      "antagonists": [
+        "external-oblique"
+      ],
+      "exerciseIds": [
+        "bw-superman",
+        "bb-deadlift",
+        "bb-rdl",
+        "bw-dead-bug"
+      ],
+      "stretchIds": [
+        "st-cat-cow",
+        "st-child-pose"
+      ],
+      "cautions": [
+        "硬拉全程保持脊柱中立，禁止弓背起",
+        "急性腰痛期不做负重伸髋"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "deltoid",
+      "nameCn": "三角肌",
+      "nameEn": "Deltoid",
+      "nameLat": "Musculus deltoideus",
+      "region": "shoulder",
+      "views": [
+        "front",
+        "back"
+      ],
+      "hotspotId": "hs-deltoid",
+      "location": "肩部外侧，覆盖肩关节周围形成肩的隆起",
+      "origin": "锁骨外侧1/3、肩峰、肩胛冈",
+      "insertion": "三角肌粗隆（肱骨外侧面）",
+      "actions": [
+        "前束：肩屈、水平内收",
+        "中束：肩外展",
+        "后束：肩伸、水平外展"
+      ],
+      "synergists": [
+        "trapezius",
+        "triceps-brachii"
+      ],
+      "antagonists": [
+        "latissimus-dorsi",
+        "pectoralis-major"
+      ],
+      "exerciseIds": [
+        "db-shoulder-press",
+        "db-lateral-raise",
+        "db-reverse-fly",
+        "band-face-pull",
+        "band-external-rotation"
+      ],
+      "stretchIds": [
+        "st-cross-body"
+      ],
+      "cautions": [
+        "侧平举控制在肩高以下，避免耸肩",
+        "肩峰撞击者慎做颈后推举"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "biceps-brachii",
+      "nameCn": "肱二头肌",
+      "nameEn": "Biceps brachii",
+      "nameLat": "Musculus biceps brachii",
+      "region": "arm",
+      "views": [
+        "front"
+      ],
+      "hotspotId": "hs-biceps-brachii",
+      "location": "上臂前面浅层",
+      "origin": "长头：肩胛骨盂上结节；短头：肩胛骨喙突",
+      "insertion": "桡骨粗隆、肱二头肌腱膜",
+      "actions": [
+        "肘关节屈",
+        "前臂旋后",
+        "协助肩屈"
+      ],
+      "synergists": [
+        "deltoid"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ],
+      "exerciseIds": [
+        "db-curl",
+        "db-hammer-curl"
+      ],
+      "stretchIds": [
+        "st-wall-biceps"
+      ],
+      "cautions": [
+        "弯举避免借力甩动躯干",
+        "肘部疼痛时减小重量与幅度"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "triceps-brachii",
+      "nameCn": "肱三头肌",
+      "nameEn": "Triceps brachii",
+      "nameLat": "Musculus triceps brachii",
+      "region": "arm",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-triceps-brachii",
+      "location": "上臂后面，占据上臂后侧大部",
+      "origin": "长头：盂下结节；外侧头与内侧头：肱骨后面",
+      "insertion": "尺骨鹰嘴",
+      "actions": [
+        "肘关节伸",
+        "长头协助肩伸与内收"
+      ],
+      "synergists": [
+        "deltoid"
+      ],
+      "antagonists": [
+        "biceps-brachii"
+      ],
+      "exerciseIds": [
+        "bw-bench-dip",
+        "cable-triceps-pushdown",
+        "db-overhead-triceps-ext",
+        "bw-push-up"
+      ],
+      "stretchIds": [
+        "st-overhead-triceps"
+      ],
+      "cautions": [
+        "下压时肘部固定于体侧，勿外张",
+        "仰卧臂屈伸用较轻重量，保护肘关节"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "rectus-abdominis",
+      "nameCn": "腹直肌",
+      "nameEn": "Rectus abdominis",
+      "nameLat": "Musculus rectus abdominis",
+      "region": "core",
+      "views": [
+        "front"
+      ],
+      "hotspotId": "hs-rectus-abdominis",
+      "location": "腹前壁正中两侧，被腱划分隔",
+      "origin": "耻骨嵴与耻骨联合",
+      "insertion": "第5–7肋软骨、胸骨剑突",
+      "actions": [
+        "脊柱屈曲",
+        "增加腹压",
+        "骨盆后倾"
+      ],
+      "synergists": [
+        "external-oblique"
+      ],
+      "antagonists": [
+        "erector-spinae"
+      ],
+      "exerciseIds": [
+        "bw-crunch",
+        "bw-plank",
+        "bw-hanging-leg-raise"
+      ],
+      "stretchIds": [
+        "st-cobra"
+      ],
+      "cautions": [
+        "卷腹以胸椎屈曲为主，勿用手拽头",
+        "腰椎间盘问题者慎做悬垂举腿"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "external-oblique",
+      "nameCn": "腹外斜肌",
+      "nameEn": "External oblique",
+      "nameLat": "Musculus obliquus externus abdominis",
+      "region": "core",
+      "views": [
+        "front"
+      ],
+      "hotspotId": "hs-external-oblique",
+      "location": "腹前外侧壁浅层，肌纤维由外上向内下斜行",
+      "origin": "第5–12肋外面",
+      "insertion": "髂嵴前部、腹白线、腹股沟韧带",
+      "actions": [
+        "躯干对侧旋转",
+        "侧屈",
+        "增加腹压"
+      ],
+      "synergists": [
+        "rectus-abdominis"
+      ],
+      "antagonists": [
+        "erector-spinae"
+      ],
+      "exerciseIds": [
+        "bw-plank",
+        "bw-dead-bug",
+        "bw-hanging-leg-raise"
+      ],
+      "stretchIds": [
+        "st-side-bend"
+      ],
+      "cautions": [
+        "侧向训练保持骨盆中立，避免塌腰"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "gluteus-maximus",
+      "nameCn": "臀大肌",
+      "nameEn": "Gluteus maximus",
+      "nameLat": "Musculus gluteus maximus",
+      "region": "lower",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-gluteus-maximus",
+      "location": "臀部浅层，形成臀部主要隆起",
+      "origin": "髂骨翼外面、骶骨与尾骨背面、骶结节韧带",
+      "insertion": "髂胫束、股骨臀肌粗隆",
+      "actions": [
+        "髋关节伸展",
+        "外旋",
+        "上部纤维协助外展"
+      ],
+      "synergists": [
+        "hamstrings"
+      ],
+      "antagonists": [
+        "quadriceps"
+      ],
+      "exerciseIds": [
+        "bw-split-squat",
+        "bw-glute-bridge",
+        "bb-hip-thrust",
+        "bb-back-squat",
+        "bb-deadlift"
+      ],
+      "stretchIds": [
+        "st-pigeon",
+        "st-figure4"
+      ],
+      "cautions": [
+        "臀推顶端收紧臀部，勿过度伸腰",
+        "深蹲时膝盖与脚尖同向"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "gluteus-medius",
+      "nameCn": "臀中肌",
+      "nameEn": "Gluteus medius",
+      "nameLat": "Musculus gluteus medius",
+      "region": "lower",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-gluteus-medius",
+      "location": "臀大肌深层外侧，髂骨翼外面上部",
+      "origin": "髂骨翼外面（臀前、后线之间）",
+      "insertion": "股骨大转子",
+      "actions": [
+        "髋关节外展",
+        "前部纤维内旋",
+        "单腿支撑时稳定骨盆"
+      ],
+      "synergists": [
+        "gluteus-maximus"
+      ],
+      "antagonists": [
+        "quadriceps"
+      ],
+      "exerciseIds": [
+        "band-lateral-walk",
+        "db-bulgarian-split-squat"
+      ],
+      "stretchIds": [
+        "st-figure4"
+      ],
+      "cautions": [
+        "侧向行走保持躯干直立，勿左右摇摆"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "quadriceps",
+      "nameCn": "股四头肌",
+      "nameEn": "Quadriceps femoris",
+      "nameLat": "Musculus quadriceps femoris",
+      "region": "lower",
+      "views": [
+        "front"
+      ],
+      "hotspotId": "hs-quadriceps",
+      "location": "大腿前面，由四块肌组成",
+      "origin": "股直肌：髂前下棘；股外侧肌、股内侧肌、股中间肌：股骨体",
+      "insertion": "经髌骨与髌韧带止于胫骨粗隆",
+      "actions": [
+        "膝关节伸展",
+        "股直肌协助髋屈"
+      ],
+      "synergists": [
+        "gluteus-maximus"
+      ],
+      "antagonists": [
+        "hamstrings"
+      ],
+      "exerciseIds": [
+        "bw-split-squat",
+        "bw-squat",
+        "bb-back-squat",
+        "machine-leg-press",
+        "db-bulgarian-split-squat"
+      ],
+      "stretchIds": [
+        "st-quad-stretch"
+      ],
+      "cautions": [
+        "深蹲膝盖不过度内扣",
+        "膝痛者减小屈膝角度并降低负荷"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "hamstrings",
+      "nameCn": "腘绳肌",
+      "nameEn": "Hamstrings",
+      "nameLat": "Musculi ischiocrurales",
+      "region": "lower",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-hamstrings",
+      "location": "大腿后侧，由半腱肌、半膜肌与股二头肌组成",
+      "origin": "坐骨结节（股二头肌短头起于股骨粗线）",
+      "insertion": "胫骨内侧髁、腓骨头",
+      "actions": [
+        "膝关节屈曲",
+        "髋关节伸展"
+      ],
+      "synergists": [
+        "gluteus-maximus"
+      ],
+      "antagonists": [
+        "quadriceps"
+      ],
+      "exerciseIds": [
+        "bw-glute-bridge",
+        "bb-rdl",
+        "bb-deadlift",
+        "machine-leg-press"
+      ],
+      "stretchIds": [
+        "st-seated-hamstring"
+      ],
+      "cautions": [
+        "罗马尼亚硬拉保持微屈膝、背部中立",
+        "柔韧性不足者先做动态热身"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "gastrocnemius-soleus",
+      "nameCn": "小腿三头肌",
+      "nameEn": "Triceps surae",
+      "nameLat": "Musculus triceps surae",
+      "region": "lower",
+      "views": [
+        "back"
+      ],
+      "hotspotId": "hs-gastrocnemius-soleus",
+      "location": "小腿后侧，由腓肠肌与比目鱼肌组成",
+      "origin": "腓肠肌：股骨内外侧髁；比目鱼肌：胫骨与腓骨后面上部",
+      "insertion": "经跟腱止于跟骨结节",
+      "actions": [
+        "踝关节跖屈",
+        "腓肠肌协助屈膝"
+      ],
+      "synergists": [
+        "hamstrings"
+      ],
+      "antagonists": [
+        "quadriceps"
+      ],
+      "exerciseIds": [
+        "bw-calf-raise",
+        "machine-calf-raise"
+      ],
+      "stretchIds": [
+        "st-calf-wall"
+      ],
+      "cautions": [
+        "提踵到底部充分下沉，避免弹震",
+        "跟腱疼痛者控制负荷与幅度"
+      ],
+      "sourceRefs": [
+        "S1",
+        "S4"
+      ]
+    }
+  ]
+}

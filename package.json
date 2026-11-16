@@ -1,0 +1,19 @@
+{
+  "name": "musclefit",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "description": "MuscleFit 轻量化肌肉解剖健身助手（uni-app + Node）",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:server": "npm --prefix src/server start",
+    "dev:client": "npm --prefix src/client run dev:h5",
+    "build:h5": "npm --prefix src/client run build:h5",
+    "smoke": "npm --prefix src/server run smoke",
+    "verify": "node scripts/verify-client.mjs",
+    "data": "node scripts/sync-data.mjs",
+    "anatomy": "node scripts/render-anatomy.mjs",
+    "media": "node scripts/build-media.mjs"
+  }
+}

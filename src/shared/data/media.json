@@ -1,0 +1,210 @@
+{
+  "_readme": "动作演示媒体索引。key 为动作 id，value 支持 {type:\"video\"|\"gif\", src, poster?, source, license}。src 用 /static/media/{actionId}.gif 或可公开访问的 https 地址。素材授权见 assets/media/README.md；没有条目的动作，客户端显示占位图，不影响功能。",
+  "_version": 2,
+  "_attribution": "演示 GIF © Gym visual — https://gymvisual.com/（经 exercises-dataset 在 180×180 分辨率下分发）",
+  "items": {
+    "bw-push-up": {
+      "type": "gif",
+      "src": "/static/media/bw-push-up.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "push-up"
+    },
+    "db-bench-press": {
+      "type": "gif",
+      "src": "/static/media/db-bench-press.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell bench press"
+    },
+    "bb-bench-press": {
+      "type": "gif",
+      "src": "/static/media/bb-bench-press.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "barbell bench press"
+    },
+    "cable-fly": {
+      "type": "gif",
+      "src": "/static/media/cable-fly.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "cable upper chest crossovers"
+    },
+    "bw-pull-up": {
+      "type": "gif",
+      "src": "/static/media/bw-pull-up.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "pull-up"
+    },
+    "cable-lat-pulldown": {
+      "type": "gif",
+      "src": "/static/media/cable-lat-pulldown.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "cable lat pulldown full range of motion"
+    },
+    "db-row": {
+      "type": "gif",
+      "src": "/static/media/db-row.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell bent over row"
+    },
+    "bb-row": {
+      "type": "gif",
+      "src": "/static/media/bb-row.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "barbell bent over row"
+    },
+    "cable-seated-row": {
+      "type": "gif",
+      "src": "/static/media/cable-seated-row.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "cable seated row"
+    },
+    "db-reverse-fly": {
+      "type": "gif",
+      "src": "/static/media/db-reverse-fly.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell reverse fly"
+    },
+    "db-shoulder-press": {
+      "type": "gif",
+      "src": "/static/media/db-shoulder-press.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell seated shoulder press"
+    },
+    "db-lateral-raise": {
+      "type": "gif",
+      "src": "/static/media/db-lateral-raise.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell lateral raise"
+    },
+    "db-curl": {
+      "type": "gif",
+      "src": "/static/media/db-curl.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell biceps curl"
+    },
+    "db-hammer-curl": {
+      "type": "gif",
+      "src": "/static/media/db-hammer-curl.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell hammer curl"
+    },
+    "cable-triceps-pushdown": {
+      "type": "gif",
+      "src": "/static/media/cable-triceps-pushdown.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "cable triceps pushdown (v-bar)"
+    },
+    "bw-hanging-leg-raise": {
+      "type": "gif",
+      "src": "/static/media/bw-hanging-leg-raise.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "hanging leg raise"
+    },
+    "bw-dead-bug": {
+      "type": "gif",
+      "src": "/static/media/bw-dead-bug.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dead bug"
+    },
+    "bb-back-squat": {
+      "type": "gif",
+      "src": "/static/media/bb-back-squat.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "barbell full squat"
+    },
+    "machine-leg-press": {
+      "type": "gif",
+      "src": "/static/media/machine-leg-press.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "sled 45в° leg press"
+    },
+    "bb-rdl": {
+      "type": "gif",
+      "src": "/static/media/bb-rdl.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "barbell romanian deadlift"
+    },
+    "bb-deadlift": {
+      "type": "gif",
+      "src": "/static/media/bb-deadlift.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "barbell deadlift"
+    },
+    "bw-glute-bridge": {
+      "type": "gif",
+      "src": "/static/media/bw-glute-bridge.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "low glute bridge on floor"
+    },
+    "bw-inverted-row": {
+      "type": "gif",
+      "src": "/static/media/bw-inverted-row.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "inverted row"
+    },
+    "bw-bench-dip": {
+      "type": "gif",
+      "src": "/static/media/bw-bench-dip.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "bench dip (knees bent)"
+    },
+    "bw-crunch": {
+      "type": "gif",
+      "src": "/static/media/bw-crunch.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "crunch floor"
+    },
+    "machine-calf-raise": {
+      "type": "gif",
+      "src": "/static/media/machine-calf-raise.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "lever standing calf raise"
+    },
+    "bw-calf-raise": {
+      "type": "gif",
+      "src": "/static/media/bw-calf-raise.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "bodyweight standing calf raise"
+    },
+    "db-overhead-triceps-ext": {
+      "type": "gif",
+      "src": "/static/media/db-overhead-triceps-ext.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "dumbbell seated triceps extension"
+    },
+    "bw-split-squat": {
+      "type": "gif",
+      "src": "/static/media/bw-split-squat.gif",
+      "source": "exercises-dataset / Gym visual",
+      "license": "© Gym visual",
+      "datasetName": "split squats"
+    }
+  }
+}

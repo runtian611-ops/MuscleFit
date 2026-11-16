@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+.npm-cache/
+
+# 环境变量（含密钥）
+.env
+.env.local
+
+# 运行时数据
+src/server/data/
+assets/audio/
+# 数据集原始 JSON（16MB，按需从上游下载，见 assets/media/README.md）
+assets/vendor/exercises.json
+
+# 构建产物与同步副本
+dist/
+src/client/static/
+src/client/src/data/
+src/client/.npm-cache/
+unpackage/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.idea/
+.vscode/

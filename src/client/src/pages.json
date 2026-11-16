@@ -1,0 +1,30 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "MuscleFit" }
+    },
+    {
+      "path": "pages/muscles/index",
+      "style": { "navigationBarTitleText": "肌肉图谱" }
+    },
+    {
+      "path": "pages/action/detail",
+      "style": { "navigationBarTitleText": "动作详情" }
+    },
+    {
+      "path": "pages/plan/index",
+      "style": { "navigationBarTitleText": "训练计划" }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": { "navigationBarTitleText": "身体情况" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleStyle": "black",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F7FA"
+  }
+}

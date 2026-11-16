@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>MuscleFit UI 预览（静态设计稿，非真实渲染）</title>
+<style>
+:root{--y:#ffd400;--ys:#fff8cc;--ink:#111;--gray:#8a8a8a;--line:#eeeef1;--bg:#f4f4f6}
+*{box-sizing:border-box;-webkit-font-smoothing:antialiased}
+body{margin:0;padding:28px;background:var(--bg);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);display:flex;gap:26px;justify-content:center;flex-wrap:wrap}
+.phone{width:340px;height:700px;background:#fff;border-radius:38px;padding:14px;box-shadow:0 10px 30px rgba(15,23,42,.10)}
+.screen{height:100%;overflow:hidden;border-radius:26px;background:#fff;position:relative}
+.tabbar{position:absolute;bottom:0;left:0;right:0;height:56px;border-top:1px solid var(--line);display:flex;background:#fff}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:#b5b5b5;gap:3px}
+.tab.on{color:#111;font-weight:700}
+.tab i{width:18px;height:18px;border-radius:5px;background:#e8e8e8;display:block}
+.tab.on i{background:#111}
+.body{padding:18px 18px 70px;height:100%;overflow:hidden}
+
+/* 首页 */
+.hero{background:var(--y);border-radius:22px;padding:20px 18px 16px}
+.hero h1{margin:0;font-size:27px;line-height:1.18;letter-spacing:-.5px}
+.hero p{margin:8px 0 0;font-size:12px;color:#5c4b00}
+.stats{display:flex;background:#111;border-radius:18px;margin-top:12px;padding:14px 8px;color:#fff}
+.stat{flex:1;text-align:center}
+.stat b{display:block;color:var(--y);font-size:20px;line-height:1}
+.stat span{font-size:10px;color:#9b9b9b}
+.cta{display:block;margin-top:12px;background:var(--y);border-radius:16px;padding:15px;text-align:center;font-weight:800;font-size:15px}
+.tiles{display:flex;gap:10px;margin-top:12px}
+.tile{flex:1;border:1px solid var(--line);border-radius:16px;padding:14px}
+.tile b{font-size:14px}
+.tile span{display:block;font-size:11px;color:var(--gray);margin-top:4px}
+.steps{margin-top:16px}
+.steps h3{font-size:13px;margin:0 0 8px}
+.step{display:flex;gap:8px;font-size:11.5px;color:#555;margin-bottom:7px;align-items:flex-start}
+.step i{width:16px;height:16px;border-radius:50%;background:#111;color:#fff;font-size:9px;font-style:normal;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.note{font-size:10px;color:#a0a0a0;line-height:1.5;margin-top:12px}
+
+/* 图谱页 */
+.seg{display:flex;background:#f1f1f3;border-radius:12px;padding:4px;margin-bottom:12px}
+.seg div{flex:1;text-align:center;font-size:12.5px;padding:8px;border-radius:9px;color:#777}
+.seg .on{background:#111;color:#fff;font-weight:700}
+.map{background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px;display:flex;justify-content:center}
+.map img{height:210px}
+.panel{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:14px}
+.panel h2{margin:0;font-size:24px;letter-spacing:-.5px}
+.tag{display:inline-block;background:var(--y);border-radius:6px;font-size:10px;font-weight:700;padding:2px 6px;margin-left:6px;vertical-align:3px}
+.kv{font-size:11.5px;color:#555;line-height:1.65;margin-top:8px}
+.kv b{color:#111}
+.acts{margin-top:10px}
+.acts h4{font-size:12px;margin:0 0 6px;color:#111}
+.act{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #f4f4f6;font-size:12px}
+.act span{color:#999;font-size:10.5px}
+
+/* 详情页 */
+.media{height:180px;border-radius:18px;background:linear-gradient(160deg,#fff9d8,#f2f2f4);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#b9b9bf;font-size:11px;gap:6px;border:1px dashed #e3e3e6}
+.play{width:44px;height:44px;border-radius:50%;background:#111;color:#ffd400;display:flex;align-items:center;justify-content:center;font-size:16px}
+.dtitle{margin:14px 0 2px;font-size:22px;letter-spacing:-.5px}
+.dsub{font-size:11.5px;color:var(--gray)}
+.g3{display:flex;gap:8px;margin-top:12px}
+.g3 div{flex:1;background:#f7f7f9;border-radius:12px;padding:10px;text-align:center}
+.g3 b{display:block;font-size:16px}
+.g3 span{font-size:10px;color:#999}
+.quote{background:var(--y);border-radius:14px;padding:12px;margin-top:12px;font-size:13px;font-weight:700;line-height:1.45}
+.h4{font-size:12px;margin:14px 0 8px;color:#111;font-weight:800}
+.li{display:flex;gap:9px;font-size:12px;color:#444;line-height:1.55;margin-bottom:8px}
+.li i{width:18px;height:18px;border-radius:50%;background:#111;color:#fff;font-size:10px;font-style:normal;display:flex;align-items:center;justify-content:center;flex:0 0 auto;margin-top:1px}
+.err{font-size:11.5px;color:#d94a4a;line-height:1.6}
+.bar{position:absolute;left:12px;right:12px;bottom:12px;height:50px;border-radius:14px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:700}
+.bar em{color:var(--y);font-style:normal}
+.label{text-align:center;font-size:12px;color:#8a8a8a;margin-top:8px}
+</style>
+</head>
+<body>
+<div>
+<div class="phone"><div class="screen"><div class="body">
+  <div class="hero"><h1>看懂肌肉<br><span style="background:#111;color:#ffd400;padding:0 6px">再练动作</span></h1><p>15 块核心肌群 · 37 个训练动作 · 16 个拉伸</p></div>
+  <div class="stats"><div class="stat"><b>15</b><span>肌群</span></div><div class="stat"><b>37</b><span>动作</span></div><div class="stat"><b>16</b><span>拉伸</span></div></div>
+  <div class="cta">从肌肉图谱开始 →</div>
+  <div class="tiles"><div class="tile"><b>按动作练</b><span>标准要领与易错点</span></div><div class="tile"><b>定制计划</b><span>按目标与器械生成</span></div></div>
+  <div class="steps"><h3>怎么用</h3>
+    <div class="step"><i>1</i><div>点肌肉，知道它长在哪、负责什么动作</div></div>
+    <div class="step"><i>2</i><div>看动作，照要领做，避开常见错误</div></div>
+    <div class="step"><i>3</i><div>按计划练，每次练完做配套拉伸</div></div>
+  </div>
+  <div class="note">内容参考 NSCA、ACE 与运动解剖学教材。有骨关节损伤或慢性病请遵医嘱，本应用不替代教练与康复师。</div>
+</div>
+<div class="tabbar"><div class="tab on"><i></i>首页</div><div class="tab"><i></i>图谱</div><div class="tab"><i></i>计划</div></div>
+</div></div>
+<div class="label">首页</div>
+</div>
+
+<div>
+<div class="phone"><div class="screen"><div class="body">
+  <div class="seg"><div class="on">正面</div><div>背面</div></div>
+  <div class="map"><img src="../anatomy/front.svg" alt=""></div>
+  <div class="panel">
+    <h2>胸大肌<span class="tag">胸</span></h2>
+    <div class="kv"><b>位置</b> 胸前壁，两侧对称，呈扇形覆盖胸廓前上部。</div>
+    <div class="kv"><b>功能</b> 肩关节内收、内旋、水平内收，推的动作主力。</div>
+    <div class="acts"><h4>练它 · 4 个动作</h4>
+      <div class="act"><div>哑铃卧推</div><span>哑铃 · 难度1</span></div>
+      <div class="act"><div>俯卧撑</div><span>自重 · 难度1</span></div>
+      <div class="act"><div>绳索夹胸</div><span>绳索 · 难度2</span></div>
+    </div>
+    <div class="acts"><h4>拉它 · 1 个动作</h4>
+      <div class="act"><div>门框胸部拉伸</div><span>拉伸 · 25秒</span></div>
+    </div>
+  </div>
+</div>
+<div class="tabbar"><div class="tab"><i></i>首页</div><div class="tab on"><i></i>图谱</div><div class="tab"><i></i>计划</div></div>
+</div></div>
+<div class="label">肌肉图谱</div>
+</div>
+
+<div>
+<div class="phone"><div class="screen"><div class="body">
+  <div class="media"><div class="play">▶</div><div>动作演示位 · 循环播放（待接入）</div></div>
+  <h1 class="dtitle">哑铃卧推</h1>
+  <div class="dsub">哑铃 · 胸 · 难度 1 · 约 40 秒/组</div>
+  <div class="g3"><div><b>4</b><span>组</span></div><div><b>8-12</b><span>次</span></div><div><b>90s</b><span>休息</span></div></div>
+  <div class="quote">记住这句：肩胛骨先收稳，肘在 45°，推到胸口正上方。</div>
+  <div class="h4">分步做对</div>
+  <div class="li"><i>1</i><div>躺下时肩胛骨向后向下贴紧凳面，腰下留一掌空隙。</div></div>
+  <div class="li"><i>2</i><div>哑铃落在胸口两侧，肘部与躯干约 45°，不要完全打平。</div></div>
+  <div class="li"><i>3</i><div>推到手臂接近伸直但不锁死，全程 3 秒下、2 秒上。</div></div>
+  <div class="h4">最容易错</div>
+  <div class="err">肩胛骨松开、肘部外展 90°、下放过深 —— 都会把压力转到肩关节。</div>
+</div>
+<div class="bar"><em>▶</em> 播报动作要领</div>
+</div></div>
+<div class="label">动作详情（含演示位与语音播报）</div>
+</div>
+</body>
+</html>
