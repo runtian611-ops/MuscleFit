@@ -65,6 +65,7 @@ fit_muscle_trainer/
 | [04_frontend.md](04_frontend.md) | 页面与交互、图谱热区、Keep 风设计令牌、验证方式 |
 | [05_media_tts.md](05_media_tts.md) | 演示素材来源与授权、语音三级降级、组间休息 |
 | [06_release_checklist.md](06_release_checklist.md) | 联调、H5/App/小程序打包、上线前逐项清单 |
+| [07_deploy_guide.md](07_deploy_guide.md) | GitHub 建仓与推送、服务器部署、Nginx/HTTPS、更新流程 |
 
 ## 5. 当前状态
 
