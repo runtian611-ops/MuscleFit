@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;font-family:-apple-system,'PingFang SC',sans-serif;}
+body{background:#f4f4f6;padding:16px;max-width:420px;margin:0 auto;}
+.head{padding:8px 4px 20px;}
+.title{font-size:24px;font-weight:800;color:#111;}
+.badge{background:#ffd400;color:#111;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-left:8px;vertical-align:2px;}
+.sub{font-size:12px;color:#8a8a8a;margin-top:6px;}
+.week{display:flex;gap:6px;margin-bottom:12px;}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0 9px;border-radius:14px;background:#fff;border:1px solid transparent;}
+.wd .d{font-size:14px;font-weight:700;color:#111;}
+.wd .t{font-size:11px;color:#b8b8b8;}
+.wd.on{background:#111;}
+.wd.on .d,.wd.on .t{color:#ffd400;}
+.wd.today{border-color:#ffd400;}
+.wd.active{transform:scale(1.05);box-shadow:0 3px 8px rgba(0,0,0,.12);}
+.filter{display:flex;justify-content:space-between;padding:0 4px 10px;font-size:12px;}
+.filter .clr{color:#111;font-weight:700;}
+.card{background:#fff;border-radius:18px;padding:18px;margin-bottom:12px;}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;}
+.dt{font-size:18px;font-weight:800;color:#111;}
+.dm{display:block;font-size:12px;color:#9a9a9a;margin-top:4px;}
+.swap{font-size:12px;color:#111;border:1px solid #111;border-radius:999px;padding:5px 12px;}
+.sl{font-size:12px;color:#9a9a9a;margin:14px 0 8px;}
+.line{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid #f4f4f6;}
+.ln{font-size:14px;font-weight:600;color:#222;}
+.lt{font-size:11px;color:#9a9a9a;display:block;}
+.ld{font-size:12px;color:#8a8a8a;}
+</style></head>
+<body>
+<div class="head">
+  <span class="title">训练计划</span><span class="badge">AI 定制</span>
+  <div class="sub">每周 3 练 · 3 个训练日 · 共 4 周</div>
+</div>
+<div class="week">
+  <div class="wd on"><div class="d">一</div><div class="t">练</div></div>
+  <div class="wd"><div class="d">二</div><div class="t">休</div></div>
+  <div class="wd on today active"><div class="d">三</div><div class="t">练</div></div>
+  <div class="wd"><div class="d">四</div><div class="t">休</div></div>
+  <div class="wd on"><div class="d">五</div><div class="t">练</div></div>
+  <div class="wd"><div class="d">六</div><div class="t">休</div></div>
+  <div class="wd"><div class="d">日</div><div class="t">休</div></div>
+</div>
+<div class="filter"><span>周三 · 只看这一天</span><span class="clr">看全部</span></div>
+<div class="card">
+  <div class="dh"><div><div class="dt">推 · 胸肩三头</div><div class="dm">约 40 分钟 · 胸大肌 · 三角肌</div></div><div class="swap">换一天</div></div>
+  <div class="sl">主训练</div>
+  <div class="line"><div><div class="ln">哑铃卧推</div><div class="lt">哑铃 · 胸大肌/三角肌 · 点这行开始休息</div></div><div class="ld">4 组 × 8-12 · 歇 90s</div></div>
+  <div class="line"><div><div class="ln">俯卧撑</div><div class="lt">自重 · 胸大肌 · 点这行开始休息</div></div><div class="ld">3 组 × 10-15 · 歇 60s</div></div>
+  <div class="sl">收尾拉伸</div>
+  <div class="line"><div><div class="ln">门框胸部拉伸</div><div class="lt">拉伸</div></div><div class="ld">2 组 × 30s</div></div>
+</div>
+</body></html>

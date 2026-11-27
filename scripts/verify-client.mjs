@@ -43,6 +43,9 @@ check('manifest.json 可解析', true);
 const vueFiles = [
   'App.vue',
   'components/MuscleMap.vue',
+  'components/ActionMedia.vue',
+  'components/MfSwiper.vue',
+  'components/MfCountUp.vue',
   ...pages.pages.map((p) => `${p.path}.vue`),
 ];
 for (const file of vueFiles) {
@@ -114,6 +117,32 @@ check('肌群引用的动作都存在', dangling.length === 0, dangling.join(','
 
 const muscleActionRefs = actions.flatMap((a) => a.primaryMuscles || []).filter((id) => !muscleIds.has(id));
 check('动作引用的肌群都存在', muscleActionRefs.length === 0, muscleActionRefs.join(','));
+
+// 3.2 动作三字段（v1.1）：至少 10 个动作具备 setup/feel/checkpoints
+const withThree = actions.filter((a) => a.setup && a.feel && Array.isArray(a.checkpoints) && a.checkpoints.length).length;
+check(`动作三字段覆盖 ${withThree} 个（≥10）`, withThree >= 10, `仅 ${withThree}`);
+
+// 3.3 肌束级图谱（v1.2）：全部肌群具备 plainExplain/palpation，肌束覆盖 ≥10
+const withPlain = muscles.filter((m) => m.plainExplain && m.palpation).length;
+check(`肌群「大白话+触诊」覆盖 ${withPlain} 块（≥15）`, withPlain >= 15, `仅 ${withPlain}`);
+const withHeads = muscles.filter((m) => Array.isArray(m.heads) && m.heads.length).length;
+check(`肌群「肌束」覆盖 ${withHeads} 块（≥10）`, withHeads >= 10, `仅 ${withHeads}`);
+
+// 3.4 动作阶梯（v1.2）：覆盖 ≥20，链条 prevId/nextId 对称且无悬空
+const laddered = actions.filter((a) => a.ladderId);
+check(`动作阶梯覆盖 ${laddered.length} 个（≥20）`, laddered.length >= 20, `仅 ${laddered.length}`);
+const ladderDangling = laddered.flatMap((a) => [a.prevId, a.nextId]).filter((id) => id && !actionIds.has(id));
+check('阶梯 prev/next 无悬空引用', ladderDangling.length === 0, [...new Set(ladderDangling)].join(','));
+const ladderAsym = laddered.filter((a) => {
+  if (!a.nextId) return false;
+  const n = actions.find((x) => x.id === a.nextId);
+  return !n || n.prevId !== a.id;
+});
+check('阶梯链条对称（next.prevId == id）', ladderAsym.length === 0, ladderAsym.map((a) => a.id).join(','));
+check(
+  '阶梯动作都带 expected 达标标准',
+  laddered.every((a) => typeof a.expected === 'string' && a.expected.length > 0),
+);
 
 // 4. 页面里点名的 actionId（抽查关键样例）
 check('动作详情页跳转参数含 id= ', readFileSync(join(src, 'pages/action/detail.vue'), 'utf8').includes('options?.id'));

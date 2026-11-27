@@ -6,6 +6,7 @@ import { normalizeProfile, defaultProfile } from '../lib/profile.js';
 import { getUserProfile, saveUserProfile, savePlan, getPlan } from '../lib/storage.js';
 import { generatePlan } from '../lib/plan-service.js';
 import { rebuildDay } from '../lib/mock-engine.js';
+import { buildCycle } from '../lib/cycle.js';
 import { validatePlan } from '../lib/validator.js';
 import { rateLimit } from '../middleware/rate-limit.js';
 
@@ -67,4 +68,13 @@ planRouter.get('/plan/:planId', (req, res) => {
   const plan = getPlan(req.params.planId);
   if (!plan) throw new ApiError('NOT_FOUND', `计划不存在：${req.params.planId}`);
   return ok(res, plan, { cached: true });
+});
+
+planRouter.post('/plan/cycle', (req, res) => {
+  const { planId, months, startDate } = req.body || {};
+  if (!planId) throw new ApiError('INVALID_INPUT', '缺少 planId');
+  const plan = getPlan(planId);
+  if (!plan) throw new ApiError('NOT_FOUND', `计划不存在：${planId}`);
+  const cycle = buildCycle(plan, { months, startDate });
+  return ok(res, cycle);
 });

@@ -27,6 +27,21 @@ export const config = {
     dir: fileURLToPath(new URL('../../../assets/audio/', import.meta.url)),
   },
 
+  auth: {
+    wechatAppId: process.env.WECHAT_APPID || '',
+    wechatSecret: process.env.WECHAT_SECRET || '',
+    appleClientId: process.env.APPLE_CLIENT_ID || '',
+  },
+
+  payment: {
+    wechatPayMchId: process.env.WECHAT_PAY_MCHID || '',
+    wechatPayKey: process.env.WECHAT_PAY_KEY || '',
+    appleSharedSecret: process.env.APPLE_SHARED_SECRET || '',
+    price: num(process.env.PRICE, 68),
+    earlyBirdPrice: num(process.env.EARLY_BIRD_PRICE, 39),
+    currency: 'CNY',
+  },
+
   planCacheTtlMs: num(process.env.PLAN_CACHE_TTL, 600000),
   rateLimitPerMin: num(process.env.RATE_LIMIT_PER_MIN, 20),
 };
@@ -37,6 +52,10 @@ export function describeConfig() {
     mode: config.ai.mock ? 'mock' : 'ai',
     model: config.ai.mock ? null : config.ai.model,
     aiKeyConfigured: Boolean(config.ai.apiKey),
+    wechatConfigured: Boolean(config.auth.wechatAppId && config.auth.wechatSecret),
+    appleConfigured: Boolean(config.auth.appleClientId),
+    wechatPayConfigured: Boolean(config.payment.wechatPayMchId && config.payment.wechatPayKey),
+    applePayConfigured: Boolean(config.payment.appleSharedSecret),
     port: config.port,
     nodeEnv: config.nodeEnv,
   };

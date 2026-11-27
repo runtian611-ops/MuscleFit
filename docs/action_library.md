@@ -10,11 +10,11 @@
 
 | 项 | 内容 |
 |---|---|
-| 版本 | v0.1（37 个训练动作 + 16 个拉伸动作） |
-| 日期 | 2026-11-16 |
+| 版本 | v0.3（61 个训练动作 + 19 个拉伸动作） |
+| 日期 | 2026-11-17 |
 | 上游 | `docs/muscle_knowledge_base.md`（15 块肌群、训练变量、命名规范） |
 | 下游 | `docs/02_architecture.md`、后端动作 JSON、AI 计划生成 |
-| 覆盖 | 胸 4 · 背 7 · 肩 4 · 臂 4 · 核心 4 · 臀 3 · 腿 3 · 小腿 1，拉伸 16 |
+| 覆盖 | 胸 6 · 背 11 · 肩 9 · 臂 9 · 核心 8 · 臀 5 · 腿 10 · 小腿 3，拉伸 19 |
 
 ---
 
@@ -45,7 +45,7 @@
 
 ---
 
-## 3. 训练动作（37 个）
+## 3. 训练动作（61 个）
 
 ### 3.1 胸部（4）
 
@@ -200,10 +200,18 @@
 | `primaryMuscles` / `secondaryMuscles` | string[] | 知识库肌群 ID |
 | `cues` | string[] | 标准要领（3 条） |
 | `drivePoints` | string[] | 发力要点 |
+| `setup` | string | 起始姿势（怎么摆好）— v1.1 新增，仅力量动作、核心 16 个已填 |
+| `feel` | string | 目标肌肉发力感受 — v1.1 新增，仅力量动作、核心 16 个已填 |
+| `checkpoints` | string[] | 自检点（3 条）— v1.1 新增，仅力量动作、核心 16 个已填 |
 | `mistakes` | string[] | 常见错误 |
 | `defaultSets` / `defaultReps` / `restSec` | number | 默认组次与休息 |
 | `contraindications` | string[] | 禁忌 |
 | `stretchIds` | string[] | 关联拉伸动作 |
+| `ladderId` | string | 动作阶梯线（如 push/row/squat/hinge/glute/triceps/core-*）— v1.2 新增，23 个核心动作已填 |
+| `level` | number | 该动作在阶梯内的第几级（1 起）— v1.2 新增 |
+| `prevId` / `nextId` | string | 更简单 / 更难版本的 actionId — v1.2 新增 |
+| `unlock` | string | 进阶到 nextId 的条件 — v1.2 新增 |
+| `expected` | string | 本级「算达标」的标准 — v1.2 新增 |
 
 ### 7.2 数据流
 

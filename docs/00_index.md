@@ -1,7 +1,7 @@
 # MuscleFit · 项目索引与快速开始
 
 > 文件保存路径：`D:\DS_WorkArea\fit_muscle_trainer\docs\00_index.md`
-> 版本：v1.0.0-rc · 2026-11-16
+> 版本：v2.0 · 2026-11-17
 
 轻量化的肌肉解剖健身助手：点人体图选肌肉 → 看对应训练/拉伸动作 → 读要领与禁忌 → 按身体情况生成训练计划 → 语音播报动作要点。
 **不做**社交、打卡社区、排行榜、商城、直播。
@@ -35,8 +35,7 @@ fit_muscle_trainer/
 ├─ assets/
 │  ├─ anatomy/            正/背 SVG 与高清预览
 │  ├─ media/gifs/         29 个动作演示 GIF
-│  ├─ audio/              53 条语音 mp3（git 忽略，可重新生成）
-│  ├─ vendor/             第三方素材原始文件与授权
+│  ├─ audio/              53 条语音 mp3（git 忽略，可重新生成）│  ├─ vendor/             第三方素材原始文件与授权
 │  └─ mock/               UI 设计稿与截图
 └─ scripts/               数据同步、校验、图谱与素材生成
 ```
@@ -48,7 +47,7 @@ fit_muscle_trainer/
 | 命令 | 作用 |
 |---|---|
 | `npm run verify` | 客户端静态校验（页面、SFC 编译、数据引用、媒体） |
-| `npm run smoke` | 后端冒烟测试（24 项，含音频可下载） |
+| `npm run smoke` | 后端冒烟测试（47 项，含音频可下载、支付、长周期） |
 | `npm run data` | 把 shared 数据与 GIF 同步进客户端 |
 | `npm run anatomy` | 重新生成正/背 SVG 预览 |
 | `node scripts/tts-texts.mjs` + `python scripts/tts_generate.py` | 重新生成 53 条语音 |
@@ -59,23 +58,26 @@ fit_muscle_trainer/
 |---|---|
 | [01_project_prd.md](01_project_prd.md) | 产品定位、痛点、功能与非需求、页面流程、技术选型、风险 |
 | [muscle_knowledge_base.md](muscle_knowledge_base.md) | 15 块肌肉解剖与训练/拉伸要点、来源分级（NSCA/ACE/教材） |
-| [action_library.md](action_library.md) | 37 个训练动作 + 16 个拉伸动作的完整库 |
+| [action_library.md](action_library.md) | 61 个训练动作 + 19 个拉伸动作的完整库（含进阶阶梯、发力感受、自检点） |
 | [02_architecture.md](02_architecture.md) | 前后端结构、数据流、Mock 模式 |
-| [03_api.md](03_api.md) | 11 个接口、计划 JSON Schema、V1–V10 校验规则、伤病映射 |
+| [03_api.md](03_api.md) | 20 个接口、计划 JSON Schema、V1–V10 校验规则、伤病映射、训练记录、支付 |
 | [04_frontend.md](04_frontend.md) | 页面与交互、图谱热区、Keep 风设计令牌、验证方式 |
 | [05_media_tts.md](05_media_tts.md) | 演示素材来源与授权、语音三级降级、组间休息 |
 | [06_release_checklist.md](06_release_checklist.md) | 联调、H5/App/小程序打包、上线前逐项清单 |
 | [07_deploy_guide.md](07_deploy_guide.md) | GitHub 建仓与推送、服务器部署、Nginx/HTTPS、更新流程 |
+| [08_next_steps.md](08_next_steps.md) | 剩余待办 + 免费服务器选型（阿里/腾讯/华为/百度/海外）与分步操作 |
+| [09_optimization_roadmap.md](09_optimization_roadmap.md) | v2 优化路线：视觉去 AI 感、肌束级图谱、动作阶梯、日程页、登录付费 |
+| [10_architecture_v2.md](10_architecture_v2.md) | 商用级架构 v2：分层、设计令牌、动效基建、组件库决策、数据与后端扩展点、ADR |
 
 ## 5. 当前状态
 
 | 模块 | 状态 |
 |---|---|
-| 后端 | 完成：11 接口、计划引擎、V1–V10 校验、Mock 降级、限流、TTS |
-| 图谱 | 完成：MIT 真实解剖 SVG，正/背 15 块肌肉可点选 |
-| 页面 | 完成：首页、图谱、动作详情、计划、档案 5 页 |
-| 素材 | 29/37 动作演示 GIF、53 条语音 mp3 |
-| 校验 | 客户端 24 项、后端 24 项，全部通过 |
+| 后端 | 完成：20 接口、计划引擎、V1–V10 校验、Mock 降级、限流、TTS、训练记录、长周期、登录、支付（真机收银台待凭证） |
+| 图谱 | 完成：MIT 真实解剖 SVG，正/背 15 块肌肉可点选 + 肌束拆分（大白话/触诊/几块） |
+| 页面 | 完成：首页（轮播/动效）、图谱、动作详情（进阶路线）、计划（周条+月历）、档案（账号+进阶包）、共 5 页 |
+| 素材 | 29/61 动作演示 GIF、53 条语音 mp3、80 动作（61 力量+19 拉伸） |
+| 校验 | 客户端 34 项、后端 47 项，全部通过 |
 | 真机 | **未验证**：本环境不能运行 Vite / 打包，需你本机跑 |
 
 ## 6. 授权与免责

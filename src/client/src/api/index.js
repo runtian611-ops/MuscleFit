@@ -73,4 +73,12 @@ export const api = {
   },
   adjustPlan: (planId, dayOfWeek) => request('/plan/adjust', { method: 'POST', data: { planId, dayOfWeek } }),
   getPlan: (planId) => request(`/plan/${planId}`),
+  buildCycle: (planId, opts = {}) => request('/plan/cycle', { method: 'POST', data: { planId, ...opts } }),
+  authStatus: () => request('/auth/status'),
+  bindWechat: (code) => request('/auth/bind-wechat', { method: 'POST', data: { code } }),
+  logWorkout: (entry) => request('/workout/log', { method: 'POST', data: entry }),
+  workoutStats: () => request('/workout/stats'),
+  workoutLog: (query = '') => request(`/workout/log${query}`),
+  paymentStatus: () => request('/payment/status'),
+  createOrder: (provider) => request('/payment/order', { method: 'POST', data: { provider } }),
 };

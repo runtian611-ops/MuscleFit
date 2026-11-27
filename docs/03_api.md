@@ -42,6 +42,7 @@
 | `AI_TIMEOUT` | 504 | AI 超时（20s） | 自动降级模板（见 §9） |
 | `AI_UPSTREAM_ERROR` | 502 | 上游返回异常 | 同 AI_TIMEOUT |
 | `TTS_FAILED` | 502 | 语音合成失败 | 提示「暂无法播放」，展示文字 |
+| `NOT_CONFIGURED` | 503 | 功能未配置（如微信 AppID 未设） | 提示「需后端配置后启用」 |
 | `INTERNAL` | 500 | 未预期错误 | 通用错误提示 |
 
 ---
@@ -61,6 +62,13 @@
 | 9 | POST | `/plan/generate` | 生成训练计划 | 5 |
 | 10 | POST | `/plan/adjust` | 局部调整计划 | 8 |
 | 11 | GET | `/plan/:planId` | 读取已生成计划 | 5 |
+| 12 | POST | `/workout/log` | 记录一次训练（打卡） | 9 |
+| 13 | GET | `/workout/log` | 查询训练历史 | 9 |
+| 14 | GET | `/workout/stats` | 训练统计（连续/总组数/按动作） | 9 |
+| 15 | GET | `/payment/status` | 进阶包状态与价格 | 10 |
+| 16 | POST | `/payment/order` | 创建买断订单 | 10 |
+| 17 | POST | `/payment/verify` | 核销支付开通进阶包 | 10 |
+| 15 | GET | `/workout/progression/:actionId` | 某动作进阶判定 | 9 |
 
 ---
 
@@ -186,6 +194,81 @@
 ### 4.11 GET /plan/:planId
 
 返回已落盘计划；不存在返回 404。
+
+### 4.12 POST /workout/log
+
+记录一次训练。请求体字段：`actionId`（必填）、`sets`（1–10，必填）、`reps`（1–100，必填）、`rpe`（1–10 可空）、`pain`（0–3 可空）、`date`（YYYY-MM-DD，缺省今天）、`planId`/`note` 可空。任一项非法返回 400 `INVALID_INPUT`（details 字段级中文）。
+
+```json
+{ "actionId": "bw-push-up", "sets": 3, "reps": 12, "rpe": 6, "pain": 0 }
+```
+
+### 4.13 GET /workout/log
+
+返回训练历史（按日期倒序），可选查询参数 `from`、`to`（YYYY-MM-DD）、`limit`。
+
+### 4.14 GET /workout/stats
+
+```json
+{ "totalSessions": 4, "totalEntries": 4, "totalSets": 18, "streakDays": 2,
+  "last7Days": 2, "last30Days": 4, "lastWorkoutDate": "2026-11-17",
+  "byAction": { "bw-push-up": { "count": 3, "sets": 13 } } }
+```
+
+### 4.15 GET /workout/progression/:actionId
+
+衔接 v1.2 `evaluateProgression`：用已落盘训练记录判该动作「该不该进阶/退化」。
+
+```json
+{ "actionId": "bw-push-up", "advance": true, "regress": false,
+  "reasons": ["最近连续 2 周每周至少 1 次达标训练…"], "sessions": [ … ] }
+```
+
+### 4.16 GET /auth/status
+
+账号与本地身份状态（免登录也有稳定 userId）。
+
+```json
+{ "userId": "usr_abc123def456", "mode": "local",
+  "wechatConfigured": false, "appleConfigured": false, "boundAt": null }
+```
+
+### 4.17 POST /auth/bind-wechat
+
+微信登录 code→session。未配置 `WECHAT_APPID/WECHAT_SECRET` 时返回 503 `NOT_CONFIGURED`，配置后调微信 `jscode2session` 换取 openid/unionid 并落盘绑定。
+
+```json
+请求 { "code": "微信 uni.login 返回的 code" }
+响应 { "userId": "usr_…", "openid": "o…", "unionid": "…" }
+```
+
+### 4.18 GET /payment/status
+
+进阶包购买状态 + 各支付渠道是否已配置 + 价格（**不含任何密钥**）。
+
+```json
+{ "tier": "free", "unlocked": false, "oneTime": true,
+  "price": 68, "earlyBirdPrice": 39, "currency": "CNY",
+  "wechatPayConfigured": false, "applePayConfigured": false }
+```
+
+### 4.19 POST /payment/order
+
+创建一次性买断订单。`provider` 为 `wechat` 或 `apple`；对应渠道未配置时返回 503 `NOT_CONFIGURED`。
+
+```json
+请求 { "provider": "wechat" }
+响应 { "orderId": "ord_…", "amount": 68, "currency": "CNY", "provider": "wechat" }
+```
+
+### 4.20 POST /payment/verify
+
+核销支付并开通进阶包（落 `entitlements` 记录）。真实实现需接入微信支付 v3 回调验签 / Apple `verifyReceipt`；未配置返回 503 `NOT_CONFIGURED`，**绝不伪造开通**。
+
+```json
+请求 { "provider": "wechat", "orderId": "ord_…", "price": 68 }
+响应 { "tier": "pro", "unlocked": true, "provider": "wechat", "purchasedAt": "…" }
+```
 
 ---
 

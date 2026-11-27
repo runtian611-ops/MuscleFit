@@ -116,6 +116,41 @@
       <text class="hint">有伤时会自动避开相关动作，并在计划里附加提醒。</text>
     </view>
 
+    <view class="card">
+      <text class="card-title">账号</text>
+      <view class="ac-row">
+        <view class="ac-status">
+          <text class="ac-mode">{{ authModeLabel }}</text>
+          <text class="ac-tip">数据保存在本机后端，跨设备同步将在账号绑定后开通。</text>
+        </view>
+        <view
+          class="ac-btn"
+          :class="{ off: !auth?.wechatConfigured, busy: binding }"
+          @click="bindWechat"
+        >
+          {{ binding ? '登录中…' : (auth?.wechatConfigured ? '微信登录' : '微信登录（待配置）') }}
+        </view>
+      </view>
+    </view>
+
+    <view class="card">
+      <text class="card-title">进阶包</text>
+      <view class="ac-row">
+        <view class="ac-status">
+          <text class="ac-mode">{{ payModeLabel }}</text>
+          <text class="ac-tip">解锁动作阶梯、进阶判定与 1/3/6 月长周期。一次性买断，无订阅。</text>
+        </view>
+        <view
+          class="ac-btn"
+          :class="{ off: !payConfigured, busy: paying }"
+          @click="upgrade"
+        >
+          {{ paying ? '处理中…' : (payConfigured ? `¥${payPrice} 升级` : '待配置') }}
+        </view>
+      </view>
+      <text v-if="!payConfigured" class="hint">支付需后端配置微信商户号 / Apple 共享密钥后启用。</text>
+    </view>
+
     <view class="btn" :class="{ busy }" @click="submit">
       {{ busy ? '正在生成计划…' : '保存并生成计划' }}
     </view>
@@ -126,7 +161,8 @@
 </template>
 
 <script setup>
-import { reactive, ref } from 'vue';
+import { reactive, ref, computed } from 'vue';
+import { onLoad } from '@dcloudio/uni-app';
 import { api } from '@/api/index.js';
 import {
   equipmentLabel,
@@ -140,6 +176,87 @@ import {
 } from '@/data/index.js';
 
 const busy = ref(false);
+const binding = ref(false);
+const auth = ref(null);
+const pay = ref(null);
+const paying = ref(false);
+
+const authModeLabel = computed(() => {
+  if (!auth.value) return '本地访客（免登录）';
+  if (auth.value.mode === 'wechat') return '已绑定微信';
+  if (auth.value.mode === 'apple') return '已绑定 Apple';
+  return '本地访客（免登录）';
+});
+
+const payModeLabel = computed(() => {
+  if (pay.value?.unlocked) return '已解锁进阶包';
+  return '免费版';
+});
+const payPrice = computed(() => pay.value?.earlyBirdPrice ?? 39);
+const payConfigured = computed(
+  () => Boolean(pay.value?.wechatPayConfigured || pay.value?.applePayConfigured),
+);
+
+onLoad(async () => {
+  try {
+    auth.value = await api.authStatus();
+  } catch (e) {
+    auth.value = null;
+  }
+  try {
+    pay.value = await api.paymentStatus();
+  } catch (e) {
+    pay.value = null;
+  }
+});
+
+async function upgrade() {
+  if (paying.value) return;
+  if (pay.value?.unlocked) return;
+  if (!payConfigured.value) {
+    uni.showToast({ title: '支付需在后端配置商户号/密钥后启用', icon: 'none' });
+    return;
+  }
+  paying.value = true;
+  try {
+    const provider = pay.value?.applePayConfigured ? 'apple' : 'wechat';
+    const order = await api.createOrder(provider);
+    uni.showModal({
+      title: '支付待接入',
+      content: `已创建订单 ${order.orderId}（¥${order.amount}）。真机拉起支付需在对应渠道接入收银台后完成。`,
+      showCancel: false,
+    });
+  } catch (err) {
+    uni.showModal({ title: '下单失败', content: err.message || '请稍后重试', showCancel: false });
+  } finally {
+    paying.value = false;
+  }
+}
+
+async function bindWechat() {
+  if (binding.value) return;
+  if (!auth.value?.wechatConfigured) {
+    uni.showToast({ title: '微信登录需在后端配置 AppID 后启用', icon: 'none' });
+    return;
+  }
+  binding.value = true;
+  try {
+    const code = await new Promise((resolve, reject) => {
+      uni.login({
+        provider: 'weixin',
+        success: (r) => resolve(r.code),
+        fail: reject,
+      });
+    });
+    await api.bindWechat(code);
+    auth.value = await api.authStatus();
+    uni.showToast({ title: '微信绑定成功', icon: 'success' });
+  } catch (err) {
+    uni.showModal({ title: '登录失败', content: err.message || '请稍后重试', showCancel: false });
+  } finally {
+    binding.value = false;
+  }
+}
 const form = reactive({
   heightCm: 172,
   weightKg: 68,
@@ -299,6 +416,44 @@ async function submit() {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+.ac-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+.ac-status {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.ac-mode {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #111;
+}
+.ac-tip {
+  font-size: 22rpx;
+  color: #a3a3a3;
+  margin-top: 8rpx;
+  line-height: 1.5;
+}
+.ac-btn {
+  padding: 16rpx 28rpx;
+  border-radius: 999rpx;
+  background: #07c160;
+  color: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.ac-btn.off {
+  background: #e8e8ec;
+  color: #9a9a9a;
+}
+.ac-btn.busy {
+  opacity: 0.6;
 }
 .btn.busy {
   opacity: 0.6;

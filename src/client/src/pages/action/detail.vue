@@ -2,7 +2,7 @@
   <view class="page" v-if="action">
     <ActionMedia :action-id="action.id" :category="action.category" />
 
-    <view class="head">
+    <view class="head anim-fade-up">
       <view class="title">{{ action.nameCn }}</view>
       <view class="en">{{ action.nameEn }}</view>
       <view class="meta">
@@ -21,17 +21,22 @@
       </view>
       <view class="chips">
         <text class="chip">{{ equipmentLabel[action.equipment] }}</text>
-        <text class="chip">难度 {{ action.difficulty }}/3</text>
+        <text class="chip">难度 {{ diffDots(action.difficulty) }}</text>
         <text class="chip" v-for="id in action.primaryMuscles" :key="id">{{ muscleName(id) }}</text>
       </view>
     </view>
 
-    <view class="oneliner">
+    <view class="oneliner anim-pop" style="animation-delay: 0.05s">
       <text class="oneliner-tag">记住这句</text>
       <text class="oneliner-text">{{ oneLiner }}</text>
     </view>
 
-    <view class="card">
+    <view class="card anim-fade-up" style="animation-delay: 0.08s" v-if="action.setup">
+      <view class="section-title">先摆好</view>
+      <view class="drive">{{ action.setup }}</view>
+    </view>
+
+    <view class="card anim-fade-up" style="animation-delay: 0.1s">
       <view class="section-title">分步做对</view>
       <view class="section-sub">按顺序做，不要跳步</view>
       <view v-for="(cue, i) in action.cues" :key="i" class="step">
@@ -40,12 +45,17 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-fade-up" style="animation-delay: 0.15s">
       <view class="section-title">发力就一句话</view>
-      <view class="drive">{{ (action.drivePoints || []).join('；') }}</view>
+      <view class="drive">{{ driveText }}</view>
     </view>
 
-    <view class="card">
+    <view class="card anim-fade-up" style="animation-delay: 0.18s" v-if="action.feel">
+      <view class="section-title">该有的感受</view>
+      <view class="drive">{{ action.feel }}</view>
+    </view>
+
+    <view class="card anim-fade-up" style="animation-delay: 0.2s">
       <view class="section-title">最容易做错</view>
       <view v-for="(m, i) in action.mistakes" :key="i" class="mistake">
         <text class="x">×</text>
@@ -53,17 +63,52 @@
       </view>
     </view>
 
-    <view class="card" v-if="action.contraindications && action.contraindications.length">
+    <view class="card anim-fade-up" style="animation-delay: 0.23s" v-if="action.checkpoints && action.checkpoints.length">
+      <view class="section-title">自检一下</view>
+      <view v-for="(c, i) in action.checkpoints" :key="i" class="chk">
+        <text class="chk-no">{{ i + 1 }}</text>
+        <text class="chk-text">{{ c }}</text>
+      </view>
+    </view>
+
+    <view class="card anim-fade-up" style="animation-delay: 0.25s" v-if="action.contraindications && action.contraindications.length">
       <view class="section-title">先看禁忌</view>
       <view v-for="(c, i) in action.contraindications" :key="i" class="caution">· {{ c }}</view>
     </view>
 
-    <view class="card" v-if="relatedStretches.length">
+    <view class="card anim-fade-up" style="animation-delay: 0.3s" v-if="relatedStretches.length">
       <view class="section-title">练完拉伸</view>
       <view v-for="s in relatedStretches" :key="s.id" class="row" @click="openAction(s.id)">
         <text class="row-name">{{ s.nameCn }}</text>
         <text class="row-time">{{ s.defaultDurationSec }} 秒</text>
         <text class="row-arrow">›</text>
+      </view>
+    </view>
+
+    <view class="card anim-fade-up" style="animation-delay: 0.33s" v-if="action.ladderId">
+      <view class="section-title">进阶路线</view>
+      <view class="section-sub">同一动作的简单 → 更难版本，练到位再往上走</view>
+      <view v-if="prevAction" class="row" @click="openAction(prevAction.id)">
+        <text class="ladder-tag down">更简单</text>
+        <text class="row-name">{{ prevAction.nameCn }}</text>
+        <text class="row-arrow">›</text>
+      </view>
+      <view class="ladder-now">
+        <text class="ladder-tag now">现在</text>
+        <text class="row-name">{{ action.nameCn }} · 第 {{ action.level }} 级</text>
+      </view>
+      <view v-if="nextAction" class="row" @click="openAction(nextAction.id)">
+        <text class="ladder-tag up">更难</text>
+        <text class="row-name">{{ nextAction.nameCn }}</text>
+        <text class="row-arrow">›</text>
+      </view>
+      <view v-if="action.unlock" class="unlock">
+        <text class="unlock-label">练到什么程度进阶</text>
+        <text class="unlock-text">{{ action.unlock }}</text>
+      </view>
+      <view class="unlock">
+        <text class="unlock-label">这一级算达标</text>
+        <text class="unlock-text">{{ action.expected }}</text>
       </view>
     </view>
 
@@ -106,8 +151,22 @@ const relatedStretches = computed(() => {
   return (action.value.stretchIds || []).map((id) => actionById[id]).filter(Boolean);
 });
 
+const prevAction = computed(() => (action.value?.prevId ? actionById[action.value.prevId] : null));
+const nextAction = computed(() => (action.value?.nextId ? actionById[action.value.nextId] : null));
+
+const driveText = computed(() => {
+  const dp = action.value?.drivePoints;
+  if (!dp) return '';
+  return (Array.isArray(dp) ? dp : [dp]).filter(Boolean).join('；');
+});
+
 function muscleName(id) {
   return muscleById[id]?.nameCn || id;
+}
+
+function diffDots(d) {
+  const n = Math.max(0, Math.min(3, Number(d) || 1));
+  return '●'.repeat(n) + '○'.repeat(3 - n);
 }
 
 function openAction(id) {
@@ -126,7 +185,7 @@ function toggleSpeak() {
 async function speakAction() {
   const a = action.value;
   if (!a) return;
-  const localText = [a.cues?.[0], a.drivePoints?.[0]].filter(Boolean).join('。');
+  const localText = [a.cues?.[0], (Array.isArray(a.drivePoints) ? a.drivePoints[0] : a.drivePoints)].filter(Boolean).join('。');
   playing.value = true;
   try {
     const data = await api.tts(a.id);
@@ -284,6 +343,35 @@ onUnload(() => {
 .x {
   font-weight: 800;
 }
+.chk {
+  display: flex;
+  align-items: flex-start;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #f3f3f3;
+}
+.chk:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.chk-no {
+  width: 44rpx;
+  height: 44rpx;
+  line-height: 44rpx;
+  text-align: center;
+  border-radius: 50%;
+  background: #fff8cc;
+  color: #7a6500;
+  font-size: 24rpx;
+  font-weight: 800;
+  margin-right: 16rpx;
+  flex-shrink: 0;
+}
+.chk-text {
+  flex: 1;
+  font-size: 27rpx;
+  line-height: 1.65;
+  color: #222;
+}
 .caution {
   font-size: 26rpx;
   color: #8a6d00;
@@ -354,6 +442,41 @@ onUnload(() => {
 .playbar.playing .play-sub {
   color: #6b5b00;
 }
+.ladder-tag {
+  flex-shrink: 0;
+  margin-right: 16rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+  font-size: 20rpx;
+  font-weight: 700;
+}
+.ladder-tag.down { background: #eef6ee; color: #46a758; }
+.ladder-tag.up { background: #fff1f0; color: #e5484d; }
+.ladder-tag.now { background: #fff8cc; color: #7a6500; }
+.ladder-now {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f3f3f3;
+}
+.unlock {
+  margin-top: 18rpx;
+  background: #fafafa;
+  border-radius: 14rpx;
+  padding: 18rpx 20rpx;
+}
+.unlock-label {
+  display: block;
+  font-size: 20rpx;
+  color: #8a8a8a;
+  margin-bottom: 6rpx;
+}
+.unlock-text {
+  font-size: 25rpx;
+  color: #333;
+  line-height: 1.6;
+}
+
 .empty {
   padding: 120rpx 40rpx;
   text-align: center;

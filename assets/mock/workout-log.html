@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>训练打卡</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: -apple-system, "PingFang SC", sans-serif; background: #f4f4f6; padding: 16px; }
+  .phone { max-width: 390px; margin: 0 auto; }
+  .stats { display: flex; align-items: center; justify-content: space-around; background: #fff; border-radius: 24px; padding: 22px 16px; margin-bottom: 14px; }
+  .stat { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .stat-num { font-size: 34px; font-weight: 800; color: #111; font-variant-numeric: tabular-nums; }
+  .stat-label { font-size: 13px; color: #8a8a8a; }
+  .divider { width: 1px; height: 46px; background: #eee; }
+  .day { background: #fff; border-radius: 24px; padding: 22px; }
+  .day-head { display: flex; justify-content: space-between; align-items: flex-start; }
+  .day-title { font-size: 20px; font-weight: 800; }
+  .day-meta { font-size: 12px; color: #9a9a9a; margin-top: 3px; }
+  .swap { font-size: 12px; border: 1px solid #111; border-radius: 999px; padding: 5px 14px; }
+  .section-label { font-size: 12px; color: #9a9a9a; margin: 18px 0 8px; letter-spacing: 1px; }
+  .line { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-top: 1px solid #f4f4f6; }
+  .line-main { display: flex; flex-direction: column; }
+  .line-name { font-size: 15px; font-weight: 600; }
+  .line-tip { font-size: 11px; color: #a3a3a3; margin-top: 2px; }
+  .line-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .line-dose { font-size: 12px; color: #666; }
+  .done { font-size: 11px; font-weight: 700; border: 1px solid #111; border-radius: 999px; padding: 4px 16px; }
+  .done.on { background: #ffd400; border-color: #ffd400; }
+  .logpanel { background: #fff; border-radius: 24px; padding: 24px; margin-top: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.16); }
+  .log-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  .log-title { font-size: 17px; font-weight: 800; }
+  .log-dose { font-size: 13px; color: #666; }
+  .log-label { font-size: 13px; color: #8a8a8a; display: block; margin: 12px 0 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font-size: 12px; color: #333; border: 1px solid #ddd; border-radius: 999px; padding: 8px 18px; }
+  .chip.on { background: #fff8cc; border-color: #ffd400; font-weight: 700; }
+  .log-btns { display: flex; gap: 12px; margin-top: 20px; }
+  .log-btn { flex: 1; height: 52px; border-radius: 16px; background: #111; color: #ffd400; font-size: 15px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .log-btn.ghost { background: #fff; color: #111; border: 2px solid #111; }
+</style>
+</head>
+<body>
+  <div class="phone">
+    <div class="stats">
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">连续打卡</span></div>
+      <div class="divider"></div>
+      <div class="stat"><span class="stat-num">18</span><span class="stat-label">累计组数</span></div>
+      <div class="divider"></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">训练天数</span></div>
+    </div>
+
+    <div class="day">
+      <div class="day-head">
+        <div><div class="day-title">推 · 胸肩三头</div><div class="day-meta">约 39 分钟 · 胸大肌 · 三角肌</div></div>
+        <div class="swap">换一天</div>
+      </div>
+      <div class="section-label">主训练</div>
+      <div class="line">
+        <div class="line-main"><span class="line-name">哑铃卧推</span><span class="line-tip">哑铃 · 胸大肌 · 点这行开始休息</span></div>
+        <div class="line-right"><span class="line-dose">4 组 × 8-12 · 歇 90s</span><span class="done on">✓</span></div>
+      </div>
+      <div class="line">
+        <div class="line-main"><span class="line-name">俯卧撑</span><span class="line-tip">自重 · 胸大肌 · 点这行开始休息</span></div>
+        <div class="line-right"><span class="line-dose">3 组 × 10-15 · 歇 60s</span><span class="done">打卡</span></div>
+      </div>
+    </div>
+
+    <div class="logpanel">
+      <div class="log-head"><span class="log-title">俯卧撑</span><span class="log-dose">3 组 × 10</span></div>
+      <span class="log-label">这次练完的吃力程度</span>
+      <div class="chips">
+        <span class="chip">轻松</span><span class="chip on">适中</span><span class="chip">吃力</span><span class="chip">力竭</span>
+      </div>
+      <span class="log-label">训练中有没有疼痛</span>
+      <div class="chips">
+        <span class="chip on">没有</span><span class="chip">轻微</span><span class="chip">中等</span><span class="chip">明显</span>
+      </div>
+      <div class="log-btns">
+        <div class="log-btn ghost">取消</div>
+        <div class="log-btn">确认打卡</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

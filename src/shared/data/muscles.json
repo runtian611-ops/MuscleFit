@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-17T05:50:00.881Z",
   "sourceNote": "依据 docs/muscle_knowledge_base.md §4 与 §7；解剖学名词取自《运动解剖学图谱》与 Gray's Anatomy 4th，训练学参数取自 NSCA-CSCS 4th 与 ACE 5th。",
   "muscles": [
     {
@@ -31,10 +31,12 @@
         "trapezius"
       ],
       "exerciseIds": [
+        "db-incline-press",
         "bb-bench-press",
         "db-bench-press",
         "cable-fly",
-        "bw-push-up"
+        "bw-push-up",
+        "machine-chest-press"
       ],
       "stretchIds": [
         "st-doorway-chest"
@@ -47,6 +49,22 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "胸前两大块，推东西、把手臂往中间夹时用它。",
+      "palpation": "一手按住对侧胸口，另一手做「推」的动作，掌心能感到它收紧。",
+      "heads": [
+        {
+          "name": "锁骨部（上胸）",
+          "focus": "上斜推举、上斜飞鸟更吃劲"
+        },
+        {
+          "name": "胸肋部（中胸）",
+          "focus": "平板卧推、俯卧撑的主力"
+        },
+        {
+          "name": "腹部（下胸）",
+          "focus": "下斜推、双杠臂屈伸更吃劲"
+        }
       ]
     },
     {
@@ -75,6 +93,9 @@
         "deltoid"
       ],
       "exerciseIds": [
+        "db-pullover",
+        "machine-seated-row",
+        "cable-straight-arm-pulldown",
         "bw-inverted-row",
         "bw-pull-up",
         "cable-lat-pulldown",
@@ -91,6 +112,18 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "背上到腰两侧的大片倒三角，把手臂往下往后拉时用。",
+      "palpation": "手臂向后下方收、挺胸时，腋下到腰两侧会收紧。",
+      "heads": [
+        {
+          "name": "上束",
+          "focus": "下拉类动作中段更吃劲"
+        },
+        {
+          "name": "下束",
+          "focus": "划船、引体时把肘拉向髋部"
+        }
       ]
     },
     {
@@ -133,6 +166,22 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "脖子到肩再到背中间的菱形肌肉，耸肩、夹肩胛用。",
+      "palpation": "耸肩时脖子两侧鼓起；挺胸夹肩胛时背中间收紧。",
+      "heads": [
+        {
+          "name": "上束",
+          "focus": "耸肩、硬拉锁定"
+        },
+        {
+          "name": "中束",
+          "focus": "肩胛后缩（划船）"
+        },
+        {
+          "name": "下束",
+          "focus": "肩胛下沉（下拉、引体）"
+        }
       ]
     },
     {
@@ -173,6 +222,18 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "肩胛骨内侧、脊柱之间的深层肌肉，负责「夹背」。",
+      "palpation": "挺胸把肩胛往脊柱夹，背中间偏上会发酸。",
+      "heads": [
+        {
+          "name": "大菱形肌",
+          "focus": "肩胛后缩的下半"
+        },
+        {
+          "name": "小菱形肌",
+          "focus": "肩胛后缩的上半"
+        }
       ]
     },
     {
@@ -206,6 +267,7 @@
         "bw-dead-bug"
       ],
       "stretchIds": [
+        "st-thoracic-rotation",
         "st-cat-cow",
         "st-child-pose"
       ],
@@ -216,6 +278,22 @@
       "sourceRefs": [
         "S1",
         "S5"
+      ],
+      "plainExplain": "脊柱两侧的两条长条，负责挺直腰背。",
+      "palpation": "趴着做「超人式」抬头抬腿时，腰背两侧收紧。",
+      "heads": [
+        {
+          "name": "髂肋肌（外侧）",
+          "focus": "侧屈、保持躯干直立"
+        },
+        {
+          "name": "最长肌（中间）",
+          "focus": "脊柱伸展主力"
+        },
+        {
+          "name": "棘肌（内侧）",
+          "focus": "贴脊柱，稳定椎体"
+        }
       ]
     },
     {
@@ -246,11 +324,16 @@
         "pectoralis-major"
       ],
       "exerciseIds": [
+        "db-front-raise",
         "db-shoulder-press",
         "db-lateral-raise",
         "db-reverse-fly",
         "band-face-pull",
-        "band-external-rotation"
+        "band-external-rotation",
+        "bb-overhead-press",
+        "machine-shoulder-press",
+        "cable-lateral-raise",
+        "bw-pike-push-up"
       ],
       "stretchIds": [
         "st-cross-body"
@@ -262,6 +345,22 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "肩膀上的圆帽，往各个方向抬手臂都用它。",
+      "palpation": "向前、向侧、向后抬手臂时，肩外侧不同位置会分别收紧。",
+      "heads": [
+        {
+          "name": "前束",
+          "focus": "向前抬臂、推举"
+        },
+        {
+          "name": "中束",
+          "focus": "向侧抬臂（侧平举）"
+        },
+        {
+          "name": "后束",
+          "focus": "向后抬臂、反向飞鸟"
+        }
       ]
     },
     {
@@ -290,7 +389,10 @@
       ],
       "exerciseIds": [
         "db-curl",
-        "db-hammer-curl"
+        "db-hammer-curl",
+        "bb-curl",
+        "db-concentration-curl",
+        "cable-curl"
       ],
       "stretchIds": [
         "st-wall-biceps"
@@ -302,6 +404,18 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "大臂前面的「老鼠肌」，弯胳膊时鼓起来。",
+      "palpation": "掌心向前弯小臂，大臂前侧收紧鼓起。",
+      "heads": [
+        {
+          "name": "长头",
+          "focus": "靠外侧，负责弯举"
+        },
+        {
+          "name": "短头",
+          "focus": "靠内侧，也参与肩屈"
+        }
       ]
     },
     {
@@ -331,7 +445,8 @@
         "bw-bench-dip",
         "cable-triceps-pushdown",
         "db-overhead-triceps-ext",
-        "bw-push-up"
+        "bw-push-up",
+        "db-triceps-kickback"
       ],
       "stretchIds": [
         "st-overhead-triceps"
@@ -343,6 +458,22 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "大臂后面的肌肉，伸直胳膊时用（占上臂大部分体积）。",
+      "palpation": "伸直手臂时，大臂后侧收紧。",
+      "heads": [
+        {
+          "name": "长头",
+          "focus": "过顶动作伸展更充分"
+        },
+        {
+          "name": "外侧头",
+          "focus": "下压、俯卧撑的爆发力"
+        },
+        {
+          "name": "内侧头",
+          "focus": "任何伸肘都参与"
+        }
       ]
     },
     {
@@ -372,7 +503,9 @@
       "exerciseIds": [
         "bw-crunch",
         "bw-plank",
-        "bw-hanging-leg-raise"
+        "bw-hanging-leg-raise",
+        "cable-crunch",
+        "bw-mountain-climber"
       ],
       "stretchIds": [
         "st-cobra"
@@ -384,6 +517,18 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "肚子前面的「八块腹肌」，卷腹时收缩。",
+      "palpation": "仰卧卷腹到顶点时，肚脐到胸骨之间收紧。",
+      "heads": [
+        {
+          "name": "上段",
+          "focus": "卷腹类动作更吃劲"
+        },
+        {
+          "name": "下段",
+          "focus": "抬腿、悬垂举腿更吃劲"
+        }
       ]
     },
     {
@@ -413,7 +558,9 @@
       "exerciseIds": [
         "bw-plank",
         "bw-dead-bug",
-        "bw-hanging-leg-raise"
+        "bw-hanging-leg-raise",
+        "bw-side-plank",
+        "bw-russian-twist"
       ],
       "stretchIds": [
         "st-side-bend"
@@ -424,7 +571,10 @@
       "sourceRefs": [
         "S1",
         "S4"
-      ]
+      ],
+      "plainExplain": "腰两侧的斜向肌肉，转体、侧屈时用。",
+      "palpation": "侧卧侧卷腹或转体时，腰侧会收紧。",
+      "heads": []
     },
     {
       "id": "gluteus-maximus",
@@ -451,6 +601,8 @@
         "quadriceps"
       ],
       "exerciseIds": [
+        "cable-glute-kickback",
+        "bw-step-up",
         "bw-split-squat",
         "bw-glute-bridge",
         "bb-hip-thrust",
@@ -458,6 +610,7 @@
         "bb-deadlift"
       ],
       "stretchIds": [
+        "st-glute-seated",
         "st-pigeon",
         "st-figure4"
       ],
@@ -468,6 +621,18 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "屁股最大那块，站起、爬坡、硬拉时发力。",
+      "palpation": "站起或臀桥到顶点时，臀部收紧。",
+      "heads": [
+        {
+          "name": "上束",
+          "focus": "外展、深蹲底部更吃劲"
+        },
+        {
+          "name": "下束",
+          "focus": "伸髋、臀桥更吃劲"
+        }
       ]
     },
     {
@@ -507,6 +672,18 @@
       "sourceRefs": [
         "S1",
         "S5"
+      ],
+      "plainExplain": "臀侧上方的肌肉，单腿站时稳定骨盆。",
+      "palpation": "侧抬腿时，臀外侧上方收紧。",
+      "heads": [
+        {
+          "name": "前束",
+          "focus": "髋内旋、稳定骨盆"
+        },
+        {
+          "name": "后束",
+          "focus": "髋外展、外旋"
+        }
       ]
     },
     {
@@ -533,6 +710,8 @@
         "hamstrings"
       ],
       "exerciseIds": [
+        "machine-leg-extension",
+        "db-goblet-squat",
         "bw-split-squat",
         "bw-squat",
         "bb-back-squat",
@@ -540,6 +719,7 @@
         "db-bulgarian-split-squat"
       ],
       "stretchIds": [
+        "st-hip-flexor",
         "st-quad-stretch"
       ],
       "cautions": [
@@ -549,6 +729,26 @@
       "sourceRefs": [
         "S1",
         "S3"
+      ],
+      "plainExplain": "大腿前面的四块，伸直膝盖、下蹲站起来用。",
+      "palpation": "坐姿伸直腿，大腿前侧收紧。",
+      "heads": [
+        {
+          "name": "股直肌",
+          "focus": "跨髋也跨膝，深蹲全程"
+        },
+        {
+          "name": "股外侧肌",
+          "focus": "大腿外侧，深蹲主力"
+        },
+        {
+          "name": "股内侧肌",
+          "focus": "膝盖内侧，锁膝稳定"
+        },
+        {
+          "name": "股中间肌",
+          "focus": "深层，协同伸膝"
+        }
       ]
     },
     {
@@ -575,6 +775,7 @@
         "quadriceps"
       ],
       "exerciseIds": [
+        "machine-leg-curl",
         "bw-glute-bridge",
         "bb-rdl",
         "bb-deadlift",
@@ -590,6 +791,22 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "大腿后面的三条，屈膝、把大腿往后拉用。",
+      "palpation": "俯卧勾腿或罗马尼亚硬拉时，大腿后侧有牵拉与收紧感。",
+      "heads": [
+        {
+          "name": "股二头肌",
+          "focus": "大腿后外侧"
+        },
+        {
+          "name": "半腱肌",
+          "focus": "大腿后内侧"
+        },
+        {
+          "name": "半膜肌",
+          "focus": "大腿后内侧深处"
+        }
       ]
     },
     {
@@ -617,7 +834,8 @@
       ],
       "exerciseIds": [
         "bw-calf-raise",
-        "machine-calf-raise"
+        "machine-calf-raise",
+        "machine-seated-calf-raise"
       ],
       "stretchIds": [
         "st-calf-wall"
@@ -629,6 +847,18 @@
       "sourceRefs": [
         "S1",
         "S4"
+      ],
+      "plainExplain": "小腿后面的肌肉，踮脚、走路、跑跳用。",
+      "palpation": "踮脚尖时，小腿后侧收紧鼓起。",
+      "heads": [
+        {
+          "name": "腓肠肌",
+          "focus": "膝伸直时踮脚（站立提踵）"
+        },
+        {
+          "name": "比目鱼肌",
+          "focus": "屈膝时踮脚（坐姿提踵）"
+        }
       ]
     }
   ]
